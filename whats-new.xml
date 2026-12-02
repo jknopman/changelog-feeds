@@ -7,7 +7,16 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:55:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:29:28 +0000</lastBuildDate>
+    <item>
+      <title>Rich text macros for Helpdesk</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/360059002271-Guide-to-Klaviyo-Helpdesk#klv-77618d87</link>
+      <description>Rich text macros for Helpdesk — Send clearer support replies faster â Add links, images, and formatting to Helpdesk macros for email, then type / to insert any macro without leaving the keyboard.
+
+(Published 2026-12-01)</description>
+      <guid isPermaLink="false">77618d873b63bdb8f48d40ab477c7973c655828f</guid>
+      <pubDate>Wed, 02 Dec 2026 08:29:28 +0000</pubDate>
+    </item>
     <item>
       <title>Knowledge page updates for Customer Agent</title>
       <link>https://help.klaviyo.com/hc/en-us/articles/getting-started-with-customer-agent#klv-d1c8f031</link>
@@ -538,15 +547,6 @@
 (Published 2026-11-06)</description>
       <guid isPermaLink="false">653aa7871f50038e910351bfbc8ddeb67f22c126</guid>
       <pubDate>Tue, 10 Nov 2026 04:29:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Gorgias connector in Composer</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-connect-and-use-apps-in-composer#klv-75026226</link>
-      <description>Gorgias connector in Composer — Composer now connects to Gorgias. Search tickets, macros and your help center, and update tickets, all in the same conversation. Find out what customers are complaining about this week and turn it into a win back flow, or pull the most common sizing questions into a fit guide email, all without leaving Composer.
-
-(Published 2026-11-06)</description>
-      <guid isPermaLink="false">750262267c9ddf650a57230260a952b79ee48010</guid>
-      <pubDate>Tue, 10 Nov 2026 04:29:31 +0000</pubDate>
     </item>
   </channel>
 </rss>
