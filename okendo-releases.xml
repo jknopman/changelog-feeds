@@ -7,7 +7,34 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 08:29:29 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 13:07:04 +0000</lastBuildDate>
+    <item>
+      <title>[Reviews] Lifetimely x Okendo integration</title>
+      <link>https://support.okendo.io/en/articles/17714779-integrating-lifetimely-with-okendo#okd-ddd685cd</link>
+      <description>Lifetimely x Okendo integration — Merchants who use Lifetimely can now pull their Okendo ratings and reviews straight into Lifetimely and see them right next to revenue, margin and repeat purchase data.
+
+(Integration / Reviews - December 2026)</description>
+      <guid isPermaLink="false">ddd685cd99fcbdd33b9b39a700b2ce254afce931</guid>
+      <pubDate>Thu, 03 Dec 2026 13:07:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Reviews] Write reviews directly inside Tapcart</title>
+      <link>https://support.okendo.io/en/articles/5771837-integrating-okendo-reviews-with-tapcart#okd-1dbf9974</link>
+      <description>Write reviews directly inside Tapcart — In the Okendo Reviews block, a form opens in the app with the product already filled in, and shoppers can add photos and videos.
+
+(Integration / Reviews - December 2026)</description>
+      <guid isPermaLink="false">1dbf99745a759043f2cff6e593487147d6f3a213</guid>
+      <pubDate>Thu, 03 Dec 2026 13:07:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Reviews] iPhone photo support</title>
+      <link>https://support.okendo.io/en/articles/5687944-customizing-the-review-process#okd-7bed3921</link>
+      <description>iPhone photo support — Shoppers can now successfully upload HEIC and HEIF photos to their reviews from a phone or a computer.
+
+(Enhancement / Reviews - November 2026)</description>
+      <guid isPermaLink="false">7bed3921bf7a5ef2a7ac196f357754efec4ce8fe</guid>
+      <pubDate>Thu, 03 Dec 2026 13:07:02 +0000</pubDate>
+    </item>
     <item>
       <title>[Reviews] Smarter grouping with Shopify tags</title>
       <link>https://support.okendo.io/en/articles/3086164-creating-groups#okd-1fa489cd</link>
@@ -18,13 +45,49 @@
       <pubDate>Mon, 16 Nov 2026 20:48:51 +0000</pubDate>
     </item>
     <item>
-      <title>[Reviews] Give store credit for reviews</title>
-      <link>https://support.okendo.io/en/articles/16209850-set-up-store-credit-as-a-direct-reward-for-earn-rule-actions#okd-14772d07</link>
-      <description>Give store credit for reviews — Reward shoppers with store credit, not just points, when they submit a product review. For multi-market stores, the reward is converted into the shopper’s local currency and paid into the correct wallet automatically.
+      <title>[Reviews] Reward coupon codes now show in exports</title>
+      <link>https://support.okendo.io/en/articles/13909417-exporting-data-from-okendo#okd-0a3f9e43</link>
+      <description>Reward coupon codes now show in exports — Merchants can see which shopper got each review reward or referral code, right in the CSV.
+
+(Enhancement / Referrals / Reviews - November 2026)</description>
+      <guid isPermaLink="false">0a3f9e43fde179e8bb070990ca74e130a55abf99</guid>
+      <pubDate>Thu, 03 Dec 2026 13:07:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Okendo Platform] Updated loyalty program language</title>
+      <link>https://support.okendo.io/en/articles/9774498-okendo-loyalty-dashboard#okd-1c48b7b0</link>
+      <description>Updated loyalty program language — Programs that reward only with store credit and coupons no longer have points language showing to shoppers. In the admin, Points Rules is now Loyalty Rules, with Earn Rewards and Redeem Rewards tabs.
+
+(Enhancement / Loyalty / Okendo Platform - November 2026)</description>
+      <guid isPermaLink="false">1c48b7b0af8955d581cef1407678763f4b75268c</guid>
+      <pubDate>Thu, 03 Dec 2026 13:07:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Reviews] Site review trigger for Shopify Flows</title>
+      <link>https://support.okendo.io/en/articles/18470515-trigger-shopify-flows-when-your-customers-share-their-experience-with-your-brand#okd-1b437f4e</link>
+      <description>Site review trigger for Shopify Flows — Merchants can now start a Shopify Flow workflow whenever a customer submits a site review.
+
+(Reviews - November 2026)</description>
+      <guid isPermaLink="false">1b437f4ec0d1251b99654d1afb448bd2c7d995ab</guid>
+      <pubDate>Thu, 03 Dec 2026 13:06:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Okendo Platform] Merchant API is now included for Growth and Power plans</title>
+      <link>https://docs.okendo.io/#okd-53e7c553</link>
+      <description>Merchant API is now included for Growth and Power plans — Growth and Power customers will now have API access free of charge, opening up API access so more brands can self-serve partner integrations.
+
+(Okendo Platform - November 2026)</description>
+      <guid isPermaLink="false">53e7c553be6efd326c303eb13e17de19bb84bff1</guid>
+      <pubDate>Thu, 03 Dec 2026 13:06:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Reviews] Award store credit for writing a review</title>
+      <link>https://support.okendo.io/en/articles/16209850-set-up-store-credit-as-a-direct-reward-for-earn-rule-actions#okd-4f7f061b</link>
+      <description>Award store credit for writing a review — Reward loyalty members with store credit the moment they submit a product review, with credit that feels like cash at checkout.
 
 (Early access (EA) / Loyalty / Reviews - October 2026)</description>
-      <guid isPermaLink="false">14772d07429db93165bb4be6629941762c0e722a</guid>
-      <pubDate>Fri, 16 Oct 2026 15:13:54 +0000</pubDate>
+      <guid isPermaLink="false">4f7f061be45d201e401820fe9c28697d8853d609</guid>
+      <pubDate>Thu, 03 Dec 2026 13:06:57 +0000</pubDate>
     </item>
     <item>
       <title>[Reviews] TikTok syndication improvements</title>
