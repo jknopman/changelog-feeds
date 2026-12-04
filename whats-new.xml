@@ -7,7 +7,34 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 08:42:45 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 19:36:30 +0000</lastBuildDate>
+    <item>
+      <title>Live translation in Customer Agent and Helpdesk</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-translate-replies-in-helpdesk#klv-726cc0bc</link>
+      <description>Live translation in Customer Agent and Helpdesk — Support shoppers in any language without leaving the inbox â Translate Helpdesk tickets and replies, preview translations before sending, and read Customer Agent conversations in your own language.
+
+(Published 2026-12-03)</description>
+      <guid isPermaLink="false">726cc0bc9d91a46adb40b66f6dfdd309b0c49f1f</guid>
+      <pubDate>Fri, 04 Dec 2026 19:36:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>Brand Library Redesign</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/360020651191-Brand-design-reference#klv-4896b477</link>
+      <description>Brand Library Redesign — Find and manage brand assets faster â Use the redesigned brand library on the new Brand tab to improve Composer outputs and speed up design in Klaviyo's editors.
+
+(Published 2026-12-03)</description>
+      <guid isPermaLink="false">4896b477794f71298bfaffc85ca8290437617d7f</guid>
+      <pubDate>Fri, 04 Dec 2026 19:36:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Send videos and PDFs over WhatsApp from Helpdesk</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/44437464852379-Klaviyo-Helpdesk-How-to-send-and-receive-media-in-a-ticket#klv-3b83ee44</link>
+      <description>Send videos and PDFs over WhatsApp from Helpdesk — Resolve WhatsApp support requests without switching channels â Send return labels, invoices, and how-to videos as PDFs and MP4s directly in Helpdesk replies.
+
+(Published 2026-12-03)</description>
+      <guid isPermaLink="false">3b83ee449498d291e7fff143d6ac592487da0fcf</guid>
+      <pubDate>Fri, 04 Dec 2026 19:36:28 +0000</pubDate>
+    </item>
     <item>
       <title>Audience locks closer to Send when determining recipients at send time</title>
       <link>https://help.klaviyo.com/hc/en-us/articles/22501501263899-How-to-change-when-a-campaign-s-recipients-are-determined#klv-77a2e127</link>
@@ -520,33 +547,6 @@
 (Published 2026-11-06)</description>
       <guid isPermaLink="false">719f9059427c97d148162d8ec642c93d8829ed42</guid>
       <pubDate>Tue, 10 Nov 2026 04:29:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>Webflow connector in Composer</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-connect-and-use-apps-in-composer#klv-0e180ed0</link>
-      <description>Webflow connector in Composer — Composer now connects to Webflow, available to every Klaviyo account. Pull in your site and CMS content and act on it in the same conversation. Turn a launch page into an announcement email, or add a new collection to your CMS and draft its campaign, all without leaving Composer.
-
-(Published 2026-11-06)</description>
-      <guid isPermaLink="false">0e180ed01c26d1acebeec761e5e9ae32d7221915</guid>
-      <pubDate>Tue, 10 Nov 2026 04:29:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>Amplitude connector in Composer</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-connect-and-use-apps-in-composer#klv-dc57ba12</link>
-      <description>Amplitude connector in Composer — Composer now connects to Amplitude. Read your product analytics, charts and dashboards in the same conversation. Find where your checkout funnel loses the most people and get a flow built to win them back, all without leaving Composer.
-
-(Published 2026-11-06)</description>
-      <guid isPermaLink="false">dc57ba122edb449dcf3e6aad2d96dc259007e279</guid>
-      <pubDate>Tue, 10 Nov 2026 04:29:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>Supermetrics connector in Composer</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-connect-and-use-apps-in-composer#klv-7d1467af</link>
-      <description>Supermetrics connector in Composer — Composer now works with Supermetrics. Connect it to bring ad results from across your platforms into Composer, so the campaigns it plans and the recommendations it makes reflect your full marketing picture.
-
-(Published 2026-11-06)</description>
-      <guid isPermaLink="false">7d1467af2f66086da48d5a4b78a5994fee2d260e</guid>
-      <pubDate>Tue, 10 Nov 2026 04:29:33 +0000</pubDate>
     </item>
   </channel>
 </rss>
