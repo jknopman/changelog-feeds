@@ -7,7 +7,16 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 13:07:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:42:45 +0000</lastBuildDate>
+    <item>
+      <title>Audience locks closer to Send when determining recipients at send time</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/22501501263899-How-to-change-when-a-campaign-s-recipients-are-determined#klv-77a2e127</link>
+      <description>Audience locks closer to Send when determining recipients at send time — Reach more recent sign-ups and segment members â Use Determine recipients at send time, which now locks audiences up to 1 hour before sending, not 2.
+
+(Published 2026-12-02)</description>
+      <guid isPermaLink="false">77a2e127cf77e77ece8de316c702a03e9ce9bc2b</guid>
+      <pubDate>Fri, 04 Dec 2026 08:42:45 +0000</pubDate>
+    </item>
     <item>
       <title>Rich text macros for Helpdesk</title>
       <link>https://help.klaviyo.com/hc/en-us/articles/360059002271-Guide-to-Klaviyo-Helpdesk#klv-77618d87</link>
@@ -538,15 +547,6 @@
 (Published 2026-11-06)</description>
       <guid isPermaLink="false">7d1467af2f66086da48d5a4b78a5994fee2d260e</guid>
       <pubDate>Tue, 10 Nov 2026 04:29:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>Notion connector in Composer</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-connect-and-use-apps-in-composer#klv-653aa787</link>
-      <description>Notion connector in Composer — Composer now connects to Notion. Search, read and update your pages and databases in the same conversation. Build a campaign from the actual Q4 brief rather than a pasted summary, or add a recap of last monthâs email and SMS results to your team wiki, all without leaving Composer.
-
-(Published 2026-11-06)</description>
-      <guid isPermaLink="false">653aa7871f50038e910351bfbc8ddeb67f22c126</guid>
-      <pubDate>Tue, 10 Nov 2026 04:29:32 +0000</pubDate>
     </item>
   </channel>
 </rss>
