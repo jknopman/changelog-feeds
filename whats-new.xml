@@ -7,7 +7,34 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 19:36:30 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:04:53 +0000</lastBuildDate>
+    <item>
+      <title>Custom CSS &amp; HTML in Forms</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/360026474752-Getting-started-with-sign-up-forms#klv-81f250e9</link>
+      <description>Custom CSS &amp; HTML in Forms — Style sign-up forms exactly to your brand â Add custom CSS to fine-tune line height and letter spacing, and use HTML blocks for tables, lists, and other custom content.
+
+(Published 2026-12-04)</description>
+      <guid isPermaLink="false">81f250e97f97a4117598bb2c51a007badbde00a6</guid>
+      <pubDate>Sat, 05 Dec 2026 04:04:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Flexible intervals for gradual sending</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/360050216012-Understanding-campaign-schedule-and-send-options#klv-d9416252</link>
+      <description>Flexible intervals for gradual sending — Control the pace of large campaigns â Send gradual batches at any interval from 1 to 60 minutes and check the estimated finish time before you schedule.
+
+(Published 2026-12-04)</description>
+      <guid isPermaLink="false">d9416252930e382c5014b17092db8b5f9024dbb6</guid>
+      <pubDate>Sat, 05 Dec 2026 04:04:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Audit, edit, and create in Customer Hub from Composer</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/getting-started-with-composer#klv-58a9b4bb</link>
+      <description>Audit, edit, and create in Customer Hub from Composer — Improve your onsite experience without building every block by hand â Ask Composer to audit your Customer Hub and build brand-matched content blocks you preview before saving.
+
+(Published 2026-12-04)</description>
+      <guid isPermaLink="false">58a9b4bb1b970b96386693638a4b8149dd4c0365</guid>
+      <pubDate>Sat, 05 Dec 2026 04:04:51 +0000</pubDate>
+    </item>
     <item>
       <title>Live translation in Customer Agent and Helpdesk</title>
       <link>https://help.klaviyo.com/hc/en-us/articles/how-to-translate-replies-in-helpdesk#klv-726cc0bc</link>
@@ -520,33 +547,6 @@
 (Published 2026-11-09)</description>
       <guid isPermaLink="false">451def867862e8c15013fa865f8354ac52852286</guid>
       <pubDate>Tue, 10 Nov 2026 04:29:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Up to 100 Accounts to 1 Parent account</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/6199831051035-Understanding-how-shared-billing-works-in-Klaviyo#klv-ecf235ee</link>
-      <description>Up to 100 Accounts to 1 Parent account — Consolidate more subsidiaries and regions under one parent account â Link up to 100 accounts in an account family, up from 34, with unified billing and usage tracking.
-
-(Published 2026-11-09)</description>
-      <guid isPermaLink="false">ecf235ee8346d33a2318f26b5a383fecf5624373</guid>
-      <pubDate>Mon, 09 Nov 2026 21:17:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>Version History in Flows</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-restore-a-previous-version-of-a-flow#klv-da484526</link>
-      <description>Version History in Flows — Edit live flows with a safety net â Restore any earlier version, see who changed what, and copy versions into drafts, including changes made by Composer.
-
-(Published 2026-11-09)</description>
-      <guid isPermaLink="false">da4845269d5008b9936ea0a64fb624a0eae7388d</guid>
-      <pubDate>Tue, 10 Nov 2026 04:29:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Calendly connector in Composer</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-connect-and-use-apps-in-composer#klv-719f9059</link>
-      <description>Calendly connector in Composer — Composer now connects to Calendly. See your event types, meetings and availability in the same conversation. Check how many slots are open this week, or create a campaign inviting VIP customers to book a styling session, all without leaving Composer.
-
-(Published 2026-11-06)</description>
-      <guid isPermaLink="false">719f9059427c97d148162d8ec642c93d8829ed42</guid>
-      <pubDate>Tue, 10 Nov 2026 04:29:36 +0000</pubDate>
     </item>
   </channel>
 </rss>
