@@ -7,7 +7,25 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:20:12 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 22:13:04 +0000</lastBuildDate>
+    <item>
+      <title>Ctrl+F in Flow Builder</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/115002774932-Getting-started-with-flows#klv-cd3ba752</link>
+      <description>Ctrl+F in Flow Builder — Work faster in large flows â Press Ctrl+F or âF to find any step by name or subject line, and return to that step after editing a message.
+
+(Published 2026-12-08)</description>
+      <guid isPermaLink="false">cd3ba7528702fd577ce18550f96a455e59231776</guid>
+      <pubDate>Tue, 08 Dec 2026 22:13:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>Shopify unsubscribes carry over to Klaviyo</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/115005080667-How-to-sync-Shopify-email-subscribers-to-a-Klaviyo-list#klv-44bb81f0</link>
+      <description>Shopify unsubscribes carry over to Klaviyo — Honor every opt-out shoppers make in Shopify â Sync email and text unsubscribes from your storefront, Shopify admin, or connected apps to Klaviyo profiles instantly.
+
+(Published 2026-12-08)</description>
+      <guid isPermaLink="false">44bb81f09289fe0569ab36965b140e83847f6bee</guid>
+      <pubDate>Tue, 08 Dec 2026 22:13:03 +0000</pubDate>
+    </item>
     <item>
       <title>Composer App Global Availability</title>
       <link>https://help.klaviyo.com/hc/en-us/articles/getting-started-with-composer-from-klaviyo#klv-e44d73aa</link>
@@ -529,24 +547,6 @@
 (Published 2026-11-10)</description>
       <guid isPermaLink="false">b7f84e3c36e95bf9ec0c60343703fe48dd7cb18e</guid>
       <pubDate>Tue, 10 Nov 2026 23:54:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>Version History for Universal Content</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/115005413888-How-to-create-and-manage-universal-and-saved-content#klv-49b9c2fd</link>
-      <description>Version History for Universal Content — Roll back a bad publish to shared headers and footers â Preview past versions of universal blocks or sections and restore one everywhere it's used.
-
-(Published 2026-11-10)</description>
-      <guid isPermaLink="false">49b9c2fd8efe72dc8bc5e6faaa0c8d807aa2a824</guid>
-      <pubDate>Wed, 11 Nov 2026 18:23:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Opt-out Anonymous Profiles</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/17655007276059-Getting-started-with-Advanced-KDP#klv-4867c1d4</link>
-      <description>Opt-out Anonymous Profiles — Reduce profile clutter and Advanced KDP costs from unidentified app users â Turn off anonymous profile creation for Klaviyo's mobile SDKs in Settings &gt; Data.
-
-(Published 2026-11-10)</description>
-      <guid isPermaLink="false">4867c1d46d85cfbee815935cbbd5ba49f970bc51</guid>
-      <pubDate>Wed, 11 Nov 2026 18:23:37 +0000</pubDate>
     </item>
   </channel>
 </rss>
