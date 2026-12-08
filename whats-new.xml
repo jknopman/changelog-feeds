@@ -7,7 +7,34 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 04:00:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:20:12 +0000</lastBuildDate>
+    <item>
+      <title>Composer App Global Availability</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/getting-started-with-composer-from-klaviyo#klv-e44d73aa</link>
+      <description>Composer App Global Availability — Composer Mobile on iOS and Android is now live in 173 countries. More Klaviyo customers can now download the app from the App Store or Google Play and take their AI marketing agent wherever they go.
+
+(Published 2026-12-07)</description>
+      <guid isPermaLink="false">e44d73aaac2ae59128314bc5e378148abc422c09</guid>
+      <pubDate>Tue, 08 Dec 2026 00:20:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Template Content View in Email Editor</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/4407911841435-Guide-to-the-email-template-editor#klv-ecdec2ee</link>
+      <description>Template Content View in Email Editor — Find any block in long emails faster â See every section, block, and hidden variant in the Template content tree, then jump to any block in one click.
+
+(Published 2026-12-07)</description>
+      <guid isPermaLink="false">ecdec2ee498d2e647a302f1573dffa76156082e3</guid>
+      <pubDate>Tue, 08 Dec 2026 00:20:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>Search in the Image Library</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/115005253688-About-email-images-best-practices#klv-c5d7e8bc</link>
+      <description>Search in the Image Library — Find the right image without re-uploading it â Search your image library by what's in each photo, like "coffee cup," not just by file name.
+
+(Published 2026-12-07)</description>
+      <guid isPermaLink="false">c5d7e8bc165c122851c02928ef8aa87c17bc20de</guid>
+      <pubDate>Tue, 08 Dec 2026 00:20:10 +0000</pubDate>
+    </item>
     <item>
       <title>Custom CSS &amp; HTML in Forms</title>
       <link>https://help.klaviyo.com/hc/en-us/articles/360026474752-Getting-started-with-sign-up-forms#klv-81f250e9</link>
@@ -520,33 +547,6 @@
 (Published 2026-11-10)</description>
       <guid isPermaLink="false">4867c1d46d85cfbee815935cbbd5ba49f970bc51</guid>
       <pubDate>Wed, 11 Nov 2026 18:23:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Instagram Live Auto-reply</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/custom-questions-social-auto-reply#klv-353cd6d0</link>
-      <description>Instagram Live Auto-reply — Turn live viewers into conversations. Pick a keyword, and anyone who comments it during your Instagram Live gets your DM automatically.
-
-(Published 2026-11-10)</description>
-      <guid isPermaLink="false">353cd6d0b887ffd43df2b5c369e990d16bcba829</guid>
-      <pubDate>Wed, 11 Nov 2026 18:23:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>Location Hub accessible via Composer</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/what-composer-can-analyze-and-create#klv-37aeb3b5</link>
-      <description>Location Hub accessible via Composer — Manage physical stores and live events in one conversation â Ask Composer to create stores, link proximity segments, and fix missing Shopify POS links, with confirmation before every change.
-
-(Published 2026-11-10)</description>
-      <guid isPermaLink="false">37aeb3b512493db58df0a6f9f8ac824b2d1378af</guid>
-      <pubDate>Wed, 11 Nov 2026 18:23:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>Personalized Content in Flows</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/tailor-sms-flow-messages-with-personalized-content#klv-451def86</link>
-      <description>Personalized Content in Flows — Match every flow text to each shopper's engagement â Use AI to adapt tone and product names in SMS and RCS messages, with automatic A/B tests against your original copy.
-
-(Published 2026-11-09)</description>
-      <guid isPermaLink="false">451def867862e8c15013fa865f8354ac52852286</guid>
-      <pubDate>Tue, 10 Nov 2026 04:29:38 +0000</pubDate>
     </item>
   </channel>
 </rss>
