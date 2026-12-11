@@ -7,7 +7,79 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 01:17:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 04:10:39 +0000</lastBuildDate>
+    <item>
+      <title>One-tap Shop sign-ups</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/17292871409947-How-to-set-up-lead-capture-with-Shop-on-a-sign-up-form#klv-c6c45f6b</link>
+      <description>One-tap Shop sign-ups — Grow your list with one-tap Shop sign-ups â Add the Continue with Shop block to popup, flyout, embedded, or full-page forms, no Shop Pay or discount required.
+
+(Published 2026-12-10)</description>
+      <guid isPermaLink="false">c6c45f6b8254fd83d830160c5adf4830d45ec267</guid>
+      <pubDate>Fri, 11 Dec 2026 04:10:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Per User Budgets in Composer</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/getting-started-with-composer#klv-61fbdce7</link>
+      <description>Per User Budgets in Composer — Open Composer to more teammates without draining shared credits â Set an AI credit budget for each user per billing cycle and track usage with in-app meters.
+
+(Published 2026-12-10)</description>
+      <guid isPermaLink="false">61fbdce79892d8400a5ae5bdda949b6ea2c87987</guid>
+      <pubDate>Fri, 11 Dec 2026 04:10:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bulk Delete Geofences</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/45194892526747-Getting-started-with-geofences#klv-f1b4467c</link>
+      <description>Bulk Delete Geofences — Clean up your geofence library faster â Select and delete multiple geofences in one action instead of removing test geofences one by one.
+
+(Published 2026-12-10)</description>
+      <guid isPermaLink="false">f1b4467c3e0b8705abb3f474df5fd097e08a1264</guid>
+      <pubDate>Fri, 11 Dec 2026 04:10:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mobile SDK queueing improvements</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/41701832186523-How-to-set-up-iOS-universal-links-and-Android-App-Links#klv-8418a070</link>
+      <description>Mobile SDK queueing improvements — Capture app events reliably on spotty networks â Flush queued events when apps background, keep requests safe through crashes, and retry failures automatically with Klaviyo's iOS and Android SDKs.
+
+(Published 2026-12-10)</description>
+      <guid isPermaLink="false">8418a070f5493978803463eabce43e548237e33a</guid>
+      <pubDate>Fri, 11 Dec 2026 04:10:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>On-Device Preview in In-App Forms</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/34567685177883-How-to-create-an-in-app-form#klv-ebbd212e</link>
+      <description>On-Device Preview in In-App Forms — Publish in-app forms with more confidence â Preview forms on real mobile devices via QR code, link, or push notification, and see live edits for up to 30 minutes.
+
+(Published 2026-12-10)</description>
+      <guid isPermaLink="false">ebbd212e49207f8c10aac0ddd51043597101cd88</guid>
+      <pubDate>Fri, 11 Dec 2026 04:10:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>Improved Search in Helpdesk</title>
+      <link>https://www.klaviyo.com/whats-new#klv-91f6da1f</link>
+      <description>Improved Search in Helpdesk — Find the right ticket without the customer's name â Search Helpdesk message bodies for any order number, tracking number, SKU, discount code, or email.
+
+(Published 2026-12-10)</description>
+      <guid isPermaLink="false">91f6da1fb464d8bb4bfe2f37af543306cb4a863a</guid>
+      <pubDate>Fri, 11 Dec 2026 04:10:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Faster Campaigns</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/40939669530011-Getting-started-with-omnichannel-campaigns#klv-0600edd4</link>
+      <description>Faster Campaigns — Build omnichannel campaigns faster and know what will send â Combine draft single-channel campaigns into one, target up to 25 lists and segments, and schedule sends with clearer controls.
+
+(Published 2026-12-09)</description>
+      <guid isPermaLink="false">0600edd4b0516fc75bbdd6cb088e0fe8168eae79</guid>
+      <pubDate>Fri, 11 Dec 2026 04:10:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>Create a Klaviyo signup form in Composer</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-edit-signup-forms-with-composer#klv-379c6be0</link>
+      <description>Create a Klaviyo signup form in Composer — Grow your list without leaving the chat â Ask Composer to build a sign-up form in Klaviyo in Shopify or Klaviyo in Wix, then save and publish it right there.
+
+(Published 2026-12-09)</description>
+      <guid isPermaLink="false">379c6be087cde2e29ee467de280fd5b4d9914b6d</guid>
+      <pubDate>Fri, 11 Dec 2026 04:10:32 +0000</pubDate>
+    </item>
     <item>
       <title>Enhanced bulk actions in Forms</title>
       <link>https://www.klaviyo.com/whats-new#klv-b99ef82f</link>
@@ -475,78 +547,6 @@
 (Published 2026-11-16)</description>
       <guid isPermaLink="false">18c12af8f30f117c59f4a2e4b42a1c082108ef62</guid>
       <pubDate>Mon, 16 Nov 2026 20:48:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Interactive Analytics + Onboarding Extensions for ChatGPT</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/46281487065243-Frequently-Asked-Questions-for-the-Klaviyo-app-for-ChatGPT#klv-f4889e9b</link>
-      <description>Interactive Analytics + Onboarding Extensions for ChatGPT — Check Klaviyo performance without leaving ChatGPT â View campaign and flow totals and top performers by revenue in a sidebar dashboard, then ask Klaviyo questions on desktop, web, or mobile.
-
-(Published 2026-11-16)</description>
-      <guid isPermaLink="false">f4889e9b4950b4345ff32a4afe473fd98a3b84d0</guid>
-      <pubDate>Tue, 17 Nov 2026 04:57:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>Create Auto-reply with Composer</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/41741460845339-How-to-convert-Instagram-followers-into-subscribers#klv-3f8dd9a1</link>
-      <description>Create Auto-reply with Composer — Grow your list from Instagram with on-brand replies, faster â Use Composer to draft Auto-replies from your past posts and brand voice, then view the segment created for each one.
-
-(Published 2026-11-16)</description>
-      <guid isPermaLink="false">3f8dd9a1e6c97806eeebf35a335bdb4668822e33</guid>
-      <pubDate>Mon, 16 Nov 2026 20:48:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>A/B Testing Push Campaigns</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/360006653972-How-to-send-a-push-notification-campaign#klv-cf5c69b6</link>
-      <description>A/B Testing Push Campaigns — Know which push message performs best before your full send â Test content or send time across up to 5 variations and automatically send the winner to everyone else.
-
-(Published 2026-11-13)</description>
-      <guid isPermaLink="false">cf5c69b66aff9a1f1c4ac11fe0519e4a8b4ff8d2</guid>
-      <pubDate>Tue, 17 Nov 2026 04:57:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>WhatsApp BSUID Support</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/about-whatsapp-usernames#klv-9548f83f</link>
-      <description>WhatsApp BSUID Support — Keep reaching WhatsApp subscribers who hide their phone number â Recognize username-only customers, keep their consent and revenue attribution, and send them campaigns and flows without a phone number.
-
-(Published 2026-11-13)</description>
-      <guid isPermaLink="false">9548f83f676938bf13a40f9f97d342b1ba5abbe8</guid>
-      <pubDate>Mon, 16 Nov 2026 20:48:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>Easier setup for Customer Agent</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/customer-agent-profile-tools#klv-606c95a4</link>
-      <description>Easier setup for Customer Agent — Get your AI support agent live faster â Set tool permissions in Connectors to Always allow, Only in skills, or Blocked, and save custom skills for sensitive tasks like refunds.
-
-(Published 2026-11-12)</description>
-      <guid isPermaLink="false">606c95a4786d4f58d1d2034c83dc05205c14c982</guid>
-      <pubDate>Thu, 12 Nov 2026 18:42:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>A/B testing in In App Forms</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/360045462071-How-to-A-B-test-a-sign-up-form#klv-ec930535</link>
-      <description>A/B testing in In App Forms — Find which in-app forms drive the most mobile engagement â Create and publish A/B tests from the forms editor, then choose a winner from a dedicated results report.
-
-(Published 2026-11-12)</description>
-      <guid isPermaLink="false">ec93053507cb4528d3973a16417d2617abededf3</guid>
-      <pubDate>Thu, 12 Nov 2026 23:58:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>Discount Affinity (Preview)</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/getting-started-with-discount-affinity#klv-98868cc0</link>
-      <description>Discount Affinity (Preview) — Protect your margin by saving offers for deal seekers â Target campaigns and flows to Deal seekers, Mixed buyers, or Full-price buyers based on each profile's discount history.
-
-(Published 2026-11-12)</description>
-      <guid isPermaLink="false">98868cc050c9efa82d1a11573fdc6d98100123ff</guid>
-      <pubDate>Thu, 12 Nov 2026 23:58:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Removing requirements from Auto-replies</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/41741460845339-How-to-convert-Instagram-followers-into-subscribers#klv-d3ea82a1</link>
-      <description>Removing requirements from Auto-replies — Reply right away without requiring contact info. Auto Replies no longer have to collect an email or phone number, so you can send a thank you message with a link and button as soon as someone uses your keyword.
-
-(Published 2026-11-10)</description>
-      <guid isPermaLink="false">d3ea82a16996336f1ee5221f955f60978db0719d</guid>
-      <pubDate>Wed, 11 Nov 2026 18:23:39 +0000</pubDate>
     </item>
   </channel>
 </rss>
