@@ -7,7 +7,16 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 04:10:39 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 03:57:42 +0000</lastBuildDate>
+    <item>
+      <title>Send test previews in a Flow</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-send-previews-of-every-email-in-a-flow#klv-0474109f</link>
+      <description>Send test previews in a Flow — Review every flow email faster before launch â Send test previews of up to 10 emails at once from the flow builder, including drafts, A/B variations, and transactional emails.
+
+(Published 2026-12-11)</description>
+      <guid isPermaLink="false">0474109f2939aa201d8dd3c0a11243eb6eb5a922</guid>
+      <pubDate>Sat, 12 Dec 2026 03:57:42 +0000</pubDate>
+    </item>
     <item>
       <title>One-tap Shop sign-ups</title>
       <link>https://help.klaviyo.com/hc/en-us/articles/17292871409947-How-to-set-up-lead-capture-with-Shop-on-a-sign-up-form#klv-c6c45f6b</link>
@@ -34,6 +43,15 @@
 (Published 2026-12-10)</description>
       <guid isPermaLink="false">f1b4467c3e0b8705abb3f474df5fd097e08a1264</guid>
       <pubDate>Fri, 11 Dec 2026 04:10:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>Publish &amp; Un-publish Forms with Composer</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/360002049952-How-to-manage-your-sign-up-forms#klv-7c8beb07</link>
+      <description>Publish &amp; Un-publish Forms with Composer — Take sign-up forms live without leaving the chat â Ask Composer to publish or unpublish a form, running the same pre-publish checks as the form editor.
+
+(Published 2026-12-10)</description>
+      <guid isPermaLink="false">7c8beb07b5e8443a7a0c3acfb87296167dd77fb9</guid>
+      <pubDate>Sat, 12 Dec 2026 03:57:41 +0000</pubDate>
     </item>
     <item>
       <title>Mobile SDK queueing improvements</title>
@@ -529,24 +547,6 @@
 (Published 2026-11-16)</description>
       <guid isPermaLink="false">d66bb64d995032094efa062cbb4d4a12abf6761a</guid>
       <pubDate>Tue, 17 Nov 2026 04:57:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Scratch card block in sign-up forms</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/360026474752-Getting-started-with-sign-up-forms#klv-45474fc2</link>
-      <description>Scratch card block in sign-up forms — Get more form submissions with a little play â Add a scratch card to any sign-up form step so visitors scratch on desktop or mobile to reveal your offer.
-
-(Published 2026-11-16)</description>
-      <guid isPermaLink="false">45474fc2c29db28c623a5ca0c1247fcbe4f65d6f</guid>
-      <pubDate>Tue, 17 Nov 2026 04:57:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>Location personalization in campaigns and flows</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/using-location-details-in-your-campaigns#klv-18c12af8</link>
-      <description>Location personalization in campaigns and flows — Send the right store details to every customer in one campaign â Insert store name, address, hours, and phone from Location Hub into email, text, and WhatsApp campaigns and flows.
-
-(Published 2026-11-16)</description>
-      <guid isPermaLink="false">18c12af8f30f117c59f4a2e4b42a1c082108ef62</guid>
-      <pubDate>Mon, 16 Nov 2026 20:48:49 +0000</pubDate>
     </item>
   </channel>
 </rss>
