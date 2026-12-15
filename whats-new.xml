@@ -7,15 +7,69 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 02:20:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:18:53 +0000</lastBuildDate>
     <item>
-      <title>Send test previews in a Flow</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-send-previews-of-every-email-in-a-flow#klv-0474109f</link>
-      <description>Send test previews in a Flow — Review every flow email faster before launch â Send test previews of up to 10 emails at once from the flow builder, including drafts, A/B variations, and transactional emails.
+      <title>Composer Mobile App iOS and Android 1.5: Helpdesk in the app</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/getting-started-with-composer-from-klaviyo#klv-2148a3c3</link>
+      <description>Composer Mobile App iOS and Android 1.5: Helpdesk in the app — Helpdesk is now built into the Composer Mobile app. You can work the inbox, open a ticket, reply and check the overview across email, Instagram, WhatsApp, text and web chat.
+
+(Published 2026-12-14)</description>
+      <guid isPermaLink="false">2148a3c3e4a6b3f5fc60d6abc144e36d1a76a515</guid>
+      <pubDate>Tue, 15 Dec 2026 08:18:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>"Add personalization" in the profile picker is now "Add dynamic content"</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/18986347580827-How-to-add-personalization-to-your-messages#klv-b89df32f</link>
+      <description>"Add personalization" in the profile picker is now "Add dynamic content" — Insert per-recipient profile data without mistaking it for a paid feature â Use the renamed Add dynamic content button in any message editor, with the same icon, menu, and tags.
+
+(Published 2026-12-14)</description>
+      <guid isPermaLink="false">b89df32f5051d2a6ad2671133adfd937c5178e80</guid>
+      <pubDate>Tue, 15 Dec 2026 08:18:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>WhatsApp transactional consent in Segments and Flows</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/19514751281307-How-to-segment-on-channel-consent#klv-40d55881</link>
+      <description>WhatsApp transactional consent in Segments and Flows — See exactly who can get WhatsApp order updates right now â Segment and split flows on current WhatsApp transactional consent, with reasons like Subscribed, Unsubscribed, or Never subscribed.
+
+(Published 2026-12-12)</description>
+      <guid isPermaLink="false">40d55881a3c896c7867a08a25b2685e3424294b9</guid>
+      <pubDate>Tue, 15 Dec 2026 08:18:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>Delete Old Spam</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/360059002271-Guide-to-Klaviyo-Helpdesk#klv-f7b40316</link>
+      <description>Delete Old Spam — Keep your Helpdesk inbox free of old spam â Clear unanswered spam tickets automatically after 90 days, and see the policy in a new Spam view banner.
 
 (Published 2026-12-11)</description>
-      <guid isPermaLink="false">0474109f2939aa201d8dd3c0a11243eb6eb5a922</guid>
-      <pubDate>Sat, 12 Dec 2026 03:57:42 +0000</pubDate>
+      <guid isPermaLink="false">f7b40316209861dfaa0b12a46c79fa0bcaf9fdb2</guid>
+      <pubDate>Tue, 15 Dec 2026 08:18:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Review up to 10 email previews in a Flow</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-send-previews-of-every-email-in-a-flow#klv-946a078a</link>
+      <description>Review up to 10 email previews in a Flow — Review every flow email faster before launch â Send test previews of up to 10 emails at once from the flow builder, including drafts, A/B variations, and transactional emails.
+
+(Published 2026-12-11)</description>
+      <guid isPermaLink="false">946a078a61544b1e82524aa2383274fb263f2599</guid>
+      <pubDate>Tue, 15 Dec 2026 08:18:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Squarespace Integration Launch</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/getting-started-with-squarespace#klv-4853d53c</link>
+      <description>Squarespace Integration Launch — Start marketing to your Squarespace customers from day one â Connect your store in a few clicks to sync subscribers, orders, and products for abandonment flows, recommendations, and segments.
+
+(Published 2026-12-11)</description>
+      <guid isPermaLink="false">4853d53c42f73b686ff4969e1ff4b887e93f9fc5</guid>
+      <pubDate>Tue, 15 Dec 2026 08:18:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Read Receipts for Inbound WhatsApp Messages</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/42141066963355-Troubleshoot-WhatsApp-message-delivery-errors#klv-8cf0b609</link>
+      <description>Read Receipts for Inbound WhatsApp Messages — Look responsive in every WhatsApp conversation â Show blue-tick read receipts to subscribers once Klaviyo processes their inbound messages, so your number never looks unmonitored.
+
+(Published 2026-12-11)</description>
+      <guid isPermaLink="false">8cf0b6093205a2d1c026812251f8b6dbf126ab79</guid>
+      <pubDate>Tue, 15 Dec 2026 08:18:47 +0000</pubDate>
     </item>
     <item>
       <title>One-tap Shop sign-ups</title>
@@ -493,60 +547,6 @@
 (Published 2026-11-16)</description>
       <guid isPermaLink="false">886b16408cc1e19aa032049dbf9797e379415c69</guid>
       <pubDate>Thu, 19 Nov 2026 19:21:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Yotpo connector in Composer</title>
-      <link>https://www.klaviyo.com/whats-new#klv-94967098</link>
-      <description>Yotpo connector in Composer — Composer now connects to Yotpo. Read your reviews and customer insights in the same conversation. Feature your top rated products in a holiday campaign, or add real review quotes to your welcome flow, all without leaving Composer.
-
-(Published 2026-11-16)</description>
-      <guid isPermaLink="false">949670985274f8d37a70febd43bf2a818b4a2842</guid>
-      <pubDate>Tue, 17 Nov 2026 19:38:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Postscript connector in Composer</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-add-and-manage-content#klv-e17085d4</link>
-      <description>Postscript connector in Composer — Read your Postscript SMS analytics in the same conversation with the new Postscript connector for Composer. Find your best performing texts from last quarter and plan a campaign around them, or check when your subscribers click most before you schedule your next send, all without leaving Composer.
-
-(Published 2026-11-16)</description>
-      <guid isPermaLink="false">e17085d4cf5f1f17cf64a9deb964f69d04e585d5</guid>
-      <pubDate>Tue, 17 Nov 2026 19:38:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>Attentive connector in Composer</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-connect-and-use-apps-in-composer#klv-1a708710</link>
-      <description>Attentive connector in Composer — Composer now connects to Attentive. Read your Attentive SMS and email campaign performance and compare it with your Klaviyo results in the same conversation. See which channel and message drove more revenue last month, or pull your best Attentive sends into a brief for your next Klaviyo campaign, all without leaving Composer.
-
-(Published 2026-11-16)</description>
-      <guid isPermaLink="false">1a708710f25ed86dbbcf7d2434614e7725979337</guid>
-      <pubDate>Tue, 17 Nov 2026 19:38:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>Auto-generate segment in Social</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/41741460845339-How-to-convert-Instagram-followers-into-subscribers#klv-2495a54c</link>
-      <description>Auto-generate segment in Social — Brands can now easily see that segments are automatically created for them in the Auto-reply dashboard with our new design associating every Auto-reply with a Segment and letting brands click into view each auto-generated segment.
-
-(Published 2026-11-16)</description>
-      <guid isPermaLink="false">2495a54cd4c607adf758535d817bf4fbb145dfa8</guid>
-      <pubDate>Mon, 16 Nov 2026 20:48:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Composer Mobile iOS 1.2: Account Setup, Artifacts, and Richer Chat</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/getting-started-with-composer-from-klaviyo#klv-46439ffb</link>
-      <description>Composer Mobile iOS 1.2: Account Setup, Artifacts, and Richer Chat — Run more of your marketing from your iPhone â Set up a Klaviyo account, review saved artifacts, and approve campaign sends, segments, and coupons with a few taps.
-
-(Published 2026-11-16)</description>
-      <guid isPermaLink="false">46439ffb6f99402226fec37a87117ed96c8ca6f8</guid>
-      <pubDate>Mon, 16 Nov 2026 20:48:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>Multiple template selection for WhatsApp</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/360059002271-Guide-to-Klaviyo-Helpdesk#klv-d66bb64d</link>
-      <description>Multiple template selection for WhatsApp — Keep WhatsApp follow-ups relevant after the 24-hour window â Choose from multiple approved templates in Helpdesk, with search, language and category labels, and a live phone preview.
-
-(Published 2026-11-16)</description>
-      <guid isPermaLink="false">d66bb64d995032094efa062cbb4d4a12abf6761a</guid>
-      <pubDate>Tue, 17 Nov 2026 04:57:27 +0000</pubDate>
     </item>
   </channel>
 </rss>
