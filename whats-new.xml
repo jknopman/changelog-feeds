@@ -7,7 +7,70 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:56:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:09:33 +0000</lastBuildDate>
+    <item>
+      <title>Routines in Composer</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-create-and-manage-routines-in-composer#klv-a288277b</link>
+      <description>Routines in Composer — Put recurring marketing work on autopilot. Tell Composer what to do, when to do it, and which connected tools to use, and it runs in the background on your schedule. You don't have to prompt it again each time. Get a weekly performance rundown, check the health of your live flows, QA campaigns before they send, or find revenue you're leaving on the table.
+
+(Published 2026-12-16)</description>
+      <guid isPermaLink="false">a288277b00083ca5f84af57778d7e9ae5503b025</guid>
+      <pubDate>Wed, 16 Dec 2026 20:09:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>Event ideas in Live Events</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/getting-started-with-live-events#klv-e9ad37fd</link>
+      <description>Event ideas in Live Events — Plan your next live event without guessing what to host â Pick an event type, location, and month to get Composer ideas based on your brand, website, and past events.
+
+(Published 2026-12-16)</description>
+      <guid isPermaLink="false">e9ad37fdd8e54a5447b3eb6860d033ff23f167a2</guid>
+      <pubDate>Wed, 16 Dec 2026 20:09:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Use RFM customer groups in Personalized Content in Flows</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/tailor-sms-flow-messages-with-personalized-content#klv-86e5ae4d</link>
+      <description>Use RFM customer groups in Personalized Content in Flows — Tune each flow message to where every customer stands â Set the tone of Personalized Content in flows by RFM group, from Champions to At risk.
+
+(Published 2026-12-16)</description>
+      <guid isPermaLink="false">86e5ae4d361817f820d753bb1135c3fbb929f43e</guid>
+      <pubDate>Wed, 16 Dec 2026 20:09:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>Import locations from Square in Location Hub</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/syncing-locations-from-square#klv-e07a35fb</link>
+      <description>Import locations from Square in Location Hub — Skip manual store setup for every Square location â Import locations into Location Hub to auto-create proximity segments and report on the in-store revenue your campaigns drive.
+
+(Published 2026-12-16)</description>
+      <guid isPermaLink="false">e07a35fb80e829644fa34037d99d5f1d74cbc1d9</guid>
+      <pubDate>Wed, 16 Dec 2026 20:09:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>Access Composer from Shopify Sidekick</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-use-the-klaviyo-extension-for-sidekick-in-shopify#klv-9bf7060d</link>
+      <description>Access Composer from Shopify Sidekick — Build Klaviyo campaigns, flows, and forms without leaving Sidekick â Ask Shopify's AI assistant to create or change one, and Composer drafts it in Klaviyo for your approval.
+
+(Published 2026-12-16)</description>
+      <guid isPermaLink="false">9bf7060da2baa4bdba6f631b009e7548acc071d9</guid>
+      <pubDate>Wed, 16 Dec 2026 20:09:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Preview and review enhancements in Campaigns</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/115005081907-How-to-preview-and-send-test-emails-in-Klaviyo#klv-9eec6beb</link>
+      <description>Preview and review enhancements in Campaigns — Check scheduled campaigns without reverting them to draft â Preview each email variation and review sending strategy, Smart Sending, and A/B test timing before and after the send.
+
+(Published 2026-12-15)</description>
+      <guid isPermaLink="false">9eec6beb75ad4f43404ee5f31f39a08a50aee581</guid>
+      <pubDate>Wed, 16 Dec 2026 20:09:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Settings Enhancement</title>
+      <link>https://www.klaviyo.com/whats-new#klv-69a3d292</link>
+      <description>Settings Enhancement — Reach any settings page in one click â Expand sections in the settings left nav to see every page, grouped under Account, Channels, Data &amp; analytics, and More.
+
+(Published 2026-12-15)</description>
+      <guid isPermaLink="false">69a3d2925039e642cda321e2f4d4c1c80e63f20e</guid>
+      <pubDate>Wed, 16 Dec 2026 20:09:27 +0000</pubDate>
+    </item>
     <item>
       <title>Composer Mobile App iOS and Android 1.5: Helpdesk in the app</title>
       <link>https://help.klaviyo.com/hc/en-us/articles/getting-started-with-composer-from-klaviyo#klv-2148a3c3</link>
@@ -484,69 +547,6 @@
 (Published 2026-11-17)</description>
       <guid isPermaLink="false">d771211413477c28f2e81216f301b67d179fd2bb</guid>
       <pubDate>Wed, 18 Nov 2026 19:14:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>Revenue attribution for In App Forms</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/34603509978907-Understanding-in-app-forms#klv-f753c767</link>
-      <description>Revenue attribution for In App Forms — See which in-app forms drive revenue â Track revenue from in-app form taps in the forms list and analytics, using the same lookback window as web forms.
-
-(Published 2026-11-17)</description>
-      <guid isPermaLink="false">f753c76793c70574aec8927d17861160e4b3aa57</guid>
-      <pubDate>Wed, 18 Nov 2026 04:01:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>Folders in Flows</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-organize-flows-with-folders#klv-cd1d9265</link>
-      <description>Folders in Flows — Keep large flow libraries easy to navigate â Organize flows into nested folders, move them in bulk, and search across every folder without changing how live flows send.
-
-(Published 2026-11-17)</description>
-      <guid isPermaLink="false">cd1d9265395f45de59384c8e50e8f4ca03c46cc7</guid>
-      <pubDate>Wed, 18 Nov 2026 19:14:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>Drivepoint connector in Composer</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-connect-and-use-apps-in-composer#klv-1f5c2f22</link>
-      <description>Drivepoint connector in Composer — Composer now connects to Drivepoint. Check your performance against your financial plan and forecasts in the same conversation. See whether this monthâs revenue is on track, or plan the campaigns you need to close a gap to forecast, all without leaving Composer.
-
-(Published 2026-11-16)</description>
-      <guid isPermaLink="false">1f5c2f220dcb208ce90590a958ab8407c89419a1</guid>
-      <pubDate>Tue, 17 Nov 2026 19:38:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hex connector in Composer</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-connect-and-use-apps-in-composer#klv-6131f4e8</link>
-      <description>Hex connector in Composer — Composer now connects to Hex. Search, run and edit your Hex projects in the same conversation, then turn the analysis into segments, campaigns and flows. Run a product affinity analysis and give each group its own segment and campaign, or turn a churn model into a win back flow, all without leaving Composer.
-
-(Published 2026-11-16)</description>
-      <guid isPermaLink="false">6131f4e87cd261040b500d50a67722a6e3680436</guid>
-      <pubDate>Tue, 17 Nov 2026 19:38:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Recharge connector for Composer</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-connect-and-use-apps-in-composer#klv-77f26625</link>
-      <description>Recharge connector for Composer — Composer now connects to Recharge. Read your subscription analytics in the same conversation to plan retention, skip save and win back messages. See why subscribers cancel and build a win back flow for each reason, or find who skips most often and send them a skip save offer, all without leaving Composer.
-
-(Published 2026-11-16)</description>
-      <guid isPermaLink="false">77f2662594d5eb439d21f1a50027631a0be630de</guid>
-      <pubDate>Tue, 17 Nov 2026 19:38:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>GrowthBook connector in Composer</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-connect-and-use-apps-in-composer#klv-017fb006</link>
-      <description>GrowthBook connector in Composer — Review and update your experiments and feature flags in the same conversation with GrowthBook. Set up a replenishment flow as a 50/50 test and track it in GrowthBook, or check which variant is winning before you plan your next campaign, all without leaving Composer.
-
-(Published 2026-11-16)</description>
-      <guid isPermaLink="false">017fb00606e0e484160c95cabe989a9868d7832d</guid>
-      <pubDate>Tue, 17 Nov 2026 19:38:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>Composer Mobile Android 1.2: Account Setup, Artifacts, and Richer Chat</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/getting-started-with-composer-from-klaviyo#klv-886b1640</link>
-      <description>Composer Mobile Android 1.2: Account Setup, Artifacts, and Richer Chat — Run more of your marketing from your iPhone â Set up a Klaviyo account, review saved artifacts, and approve campaign sends, segments, and coupons with a few taps.
-
-(Published 2026-11-16)</description>
-      <guid isPermaLink="false">886b16408cc1e19aa032049dbf9797e379415c69</guid>
-      <pubDate>Thu, 19 Nov 2026 19:21:15 +0000</pubDate>
     </item>
   </channel>
 </rss>
