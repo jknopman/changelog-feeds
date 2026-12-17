@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 03:01:42 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:04:47 +0000</lastBuildDate>
     <item>
       <title>Routines in Composer</title>
       <link>https://help.klaviyo.com/hc/en-us/articles/how-to-create-and-manage-routines-in-composer#klv-a288277b</link>
@@ -88,6 +88,15 @@
 (Published 2026-12-14)</description>
       <guid isPermaLink="false">c116f86bb8648433977f41fe25ec1946cabed36c</guid>
       <pubDate>Thu, 17 Dec 2026 03:01:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>Boulevard and Zenoti Application Objects</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/16130796656667-Boulevard-data-reference#klv-db1c3691</link>
+      <description>Boulevard and Zenoti Application Objects — Keep wellness members coming back with live booking data â Segment and trigger flows on Boulevard and Zenoti memberships, appointments, and packages, like reminders before a membership expires.
+
+(Published 2026-12-14)</description>
+      <guid isPermaLink="false">db1c369181981e27fe6aea1a38d31a169bdff0fb</guid>
+      <pubDate>Thu, 17 Dec 2026 17:04:47 +0000</pubDate>
     </item>
     <item>
       <title>"Add personalization" in the profile picker is now "Add dynamic content"</title>
@@ -538,15 +547,6 @@
 (Published 2026-11-17)</description>
       <guid isPermaLink="false">d12667dda52b19c2a3437eb37e9f27096ba35077</guid>
       <pubDate>Wed, 18 Nov 2026 19:14:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Easier sign in on the Composer mobile app</title>
-      <link>https://www.klaviyo.com/whats-new#klv-a9402817</link>
-      <description>Easier sign in on the Composer mobile app — Give your whole team secure mobile access to Klaviyo's Composer app â Sign in with company single sign-on, Google, or passkeys, using the same password and MFA rules as the web.
-
-(Published 2026-11-17)</description>
-      <guid isPermaLink="false">a94028178dd552bf24aa41edd79f497071e9e9aa</guid>
-      <pubDate>Wed, 18 Nov 2026 19:14:36 +0000</pubDate>
     </item>
   </channel>
 </rss>
