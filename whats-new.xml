@@ -7,7 +7,61 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 01:51:01 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:04:03 +0000</lastBuildDate>
+    <item>
+      <title>Product Recommendation Improvements</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/115005082787-How-to-use-product-feeds-and-recommendations#klv-ec555489</link>
+      <description>Product Recommendation Improvements — Product recommendations now go past the product to the variant. For each shopper, Klaviyo picks the size and color they're most likely to buy, and only from what's in stock, so the item you show is one they can order right now. It works across email, SMS and onsite, in the product feeds you already use.
+
+(Published 2026-12-21)</description>
+      <guid isPermaLink="false">ec555489e878d336655d6dddd95bb5150c71019f</guid>
+      <pubDate>Mon, 21 Dec 2026 20:04:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>Personalization Lift Reporting</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/33789259613595-Getting-started-with-Personalization#klv-e1427bc4</link>
+      <description>Personalization Lift Reporting — Personalization now shows its own results. Personalized Send Time, Audience Optimization and Personalized Content are each measured against a shared holdout group. You can see how each one moves opens, clicks, orders and unsubscribes, spot what's working and scale it. Each result appears once there's enough data to call it.
+
+(Published 2026-12-21)</description>
+      <guid isPermaLink="false">e1427bc40b1e5aa08bb6f125312721b92ec59efc</guid>
+      <pubDate>Mon, 21 Dec 2026 20:04:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>Find broken blocks in the drag-and-drop editor</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/4402386684187-Troubleshooting-email-template-error-messages#klv-29b72b7e</link>
+      <description>Find broken blocks in the drag-and-drop editor — Fix broken personalization in drag-and-drop emails faster â View every broken tag or variable in the new Alerts panel and jump straight to the block that needs fixing.
+
+(Published 2026-12-21)</description>
+      <guid isPermaLink="false">29b72b7ee438f39b7ddc94f9ea29dd4c2dba9b72</guid>
+      <pubDate>Mon, 21 Dec 2026 20:04:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kiosk mode in Forms and Web</title>
+      <link>https://www.klaviyo.com/whats-new#klv-dc007234</link>
+      <description>Kiosk mode in Forms and Web — Count every shared-tablet sign-up as its own person â Turn on kiosk mode so each in-store or event sign-up gets its own form events and triggers your flows.
+
+(Published 2026-12-21)</description>
+      <guid isPermaLink="false">dc007234f2b6f39bd3fe8776277cb4872b7f5bd7</guid>
+      <pubDate>Mon, 21 Dec 2026 20:04:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Composer Per User Budgets</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/how-your-composer-billing-plan-works#klv-24517d29</link>
+      <description>Composer Per User Budgets — Keep shared Composer credits from running out early â Set an AI credit budget for each user per billing cycle, one at a time or in bulk.
+
+(Published 2026-12-21)</description>
+      <guid isPermaLink="false">24517d29a396fe850b087af449740586ffc7c677</guid>
+      <pubDate>Mon, 21 Dec 2026 20:03:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Toast Catalogs available in Object Blocks and Feeds</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/24302505547163-Getting-started-with-Toast#klv-92b20071</link>
+      <description>Toast Catalogs available in Object Blocks and Feeds — Keep every restaurant email on the current menu â Sync each location's Toast menus, prices, photos, and hours into Klaviyo and show them in emails with Object Blocks and Object Feeds.
+
+(Published 2026-12-18)</description>
+      <guid isPermaLink="false">92b20071dbb4e35141dddc9166fb58a9adbd3ee1</guid>
+      <pubDate>Mon, 21 Dec 2026 20:03:58 +0000</pubDate>
+    </item>
     <item>
       <title>Answer Instagram DMs in Customer Agent</title>
       <link>https://help.klaviyo.com/hc/en-us/articles/getting-started-with-customer-agent#klv-ba1b8cb8</link>
@@ -25,6 +79,15 @@
 (Published 2026-12-16)</description>
       <guid isPermaLink="false">a288277b00083ca5f84af57778d7e9ae5503b025</guid>
       <pubDate>Wed, 16 Dec 2026 20:09:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>Translations with Composer</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/troubleshooting-smart-translations#klv-46ddd2ee</link>
+      <description>Translations with Composer — For brands that translate their messages, Composer can read and edit the copy for each language, refresh translations that are out of date, remove a language, manage glossary and do-not-translate terms, and translate images in email templates.
+
+(Published 2026-12-16)</description>
+      <guid isPermaLink="false">46ddd2ee1a184387ae6f52cb9f9dd5ab2bfe351d</guid>
+      <pubDate>Mon, 21 Dec 2026 20:03:57 +0000</pubDate>
     </item>
     <item>
       <title>Event ideas in Live Events</title>
@@ -484,69 +547,6 @@
 (Published 2026-11-20)</description>
       <guid isPermaLink="false">1a23a742b101e1da38d3a560a9cac5e1830560e5</guid>
       <pubDate>Mon, 23 Nov 2026 22:27:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>Connected app controls</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-approve-and-manage-user-managed-apps#klv-c32aa7fd</link>
-      <description>Connected app controls — Control who connects apps to your Klaviyo account â Approve user-scoped apps, see which users installed each one, and revoke access from one place.
-
-(Published 2026-11-20)</description>
-      <guid isPermaLink="false">c32aa7fdbb0e1651704b4dd3440165afd1dd3ca7</guid>
-      <pubDate>Mon, 23 Nov 2026 22:27:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Create custom object types and manage records in Composer</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/what-composer-can-analyze-and-create#klv-aeac87e9</link>
-      <description>Create custom object types and manage records in Composer — Model business-specific data right where you plan your marketing â Create custom object types, add records, and update values for pets, properties, or subscriptions in Composer, with your approval.
-
-(Published 2026-11-19)</description>
-      <guid isPermaLink="false">aeac87e91610e61b6f3d1c0b4cbb16505182b50a</guid>
-      <pubDate>Thu, 19 Nov 2026 19:21:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>Delete Chat History in Composer</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/getting-started-with-composer#klv-5699e548</link>
-      <description>Delete Chat History in Composer — Before, customers' Composer chat history kept every conversation, so the ones they wanted to come back to were harder to find. Now customers can delete Composer chats they no longer need and keep their history tidy, so the conversations they return to are easier to find.
-
-(Published 2026-11-18)</description>
-      <guid isPermaLink="false">5699e548539504460b7ed2b475f88eb15e853f54</guid>
-      <pubDate>Wed, 18 Nov 2026 19:14:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>New Customer Agent review connectors</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/understanding-tools#klv-9ac8515a</link>
-      <description>New Customer Agent review connectors — Resolve more review and return questions without a handoff â Connect Judge.me, Loox, Fera, Junip, and parcelLab so Customer Agent can cite real reviews and route returns.
-
-(Published 2026-11-18)</description>
-      <guid isPermaLink="false">9ac8515a93b6cc79ad75f76433ee6245d540e93d</guid>
-      <pubDate>Wed, 18 Nov 2026 19:14:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Version history for sign-up forms and landing pages</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/34603509978907-Understanding-in-app-forms#klv-0155a024</link>
-      <description>Version history for sign-up forms and landing pages — Recover from form mistakes without rebuilding â Preview past versions of sign-up forms and landing pages, save checkpoints, and restore any version to your draft without changing what's live.
-
-(Published 2026-11-18)</description>
-      <guid isPermaLink="false">0155a024a5f38055eba53dbde58032b15fee09c6</guid>
-      <pubDate>Thu, 19 Nov 2026 19:21:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cross Channel Memory in Customer Agent</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/understanding-customer-agent-memory#klv-85d3d08a</link>
-      <description>Cross Channel Memory in Customer Agent — Give returning shoppers support that picks up where they left off â Let Customer Agent recall profile details, past conversations, Helpdesk interactions, and saved preferences across channels.
-
-(Published 2026-11-18)</description>
-      <guid isPermaLink="false">85d3d08ae658433411caf3fe0c0ac5dfa815828a</guid>
-      <pubDate>Wed, 18 Nov 2026 19:14:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Agentic Developer Docs</title>
-      <link>https://www.klaviyo.com/whats-new#klv-1703a4b5</link>
-      <description>Agentic Developer Docs — Build on Klaviyo faster with your AI assistant â Open any developer doc in Claude, ChatGPT, or Cursor and use ready-made skills to write working API code.
-
-(Published 2026-11-18)</description>
-      <guid isPermaLink="false">1703a4b5c4246a333bd5846d672cd4cca67c5ff0</guid>
-      <pubDate>Thu, 19 Nov 2026 19:21:17 +0000</pubDate>
     </item>
   </channel>
 </rss>
