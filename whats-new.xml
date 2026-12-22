@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:04:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:41:41 +0000</lastBuildDate>
     <item>
       <title>Product Recommendation Improvements</title>
       <link>https://help.klaviyo.com/hc/en-us/articles/115005082787-How-to-use-product-feeds-and-recommendations#klv-ec555489</link>
@@ -34,6 +34,15 @@
 (Published 2026-12-21)</description>
       <guid isPermaLink="false">29b72b7ee438f39b7ddc94f9ea29dd4c2dba9b72</guid>
       <pubDate>Mon, 21 Dec 2026 20:04:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Activity Logs API</title>
+      <link>https://www.klaviyo.com/whats-new#klv-50b144f8</link>
+      <description>Activity Logs API — Debug integrations faster without clicking through the app â Use the Activity Logs API and Klaviyo MCP Server to list recent API calls, find failures, and report usage metrics.
+
+(Published 2026-12-21)</description>
+      <guid isPermaLink="false">50b144f8f57b4b0bf0dc2c4de2065d41a00c0310</guid>
+      <pubDate>Tue, 22 Dec 2026 03:41:41 +0000</pubDate>
     </item>
     <item>
       <title>Kiosk mode in Forms and Web</title>
@@ -538,15 +547,6 @@
 (Published 2026-11-20)</description>
       <guid isPermaLink="false">73ece8b7b4a3d92ca6c6928b7bc537e26b1d3341</guid>
       <pubDate>Mon, 23 Nov 2026 22:27:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Onboarding skills for Klaviyo MCP</title>
-      <link>https://www.klaviyo.com/whats-new#klv-1a23a742</link>
-      <description>Onboarding skills for Klaviyo MCP — Give your AI agent a reliable first session in Klaviyo â Install four skills for MCP-connected agents covering account tours, weekly briefs, drafts you approve, and brand voice.
-
-(Published 2026-11-20)</description>
-      <guid isPermaLink="false">1a23a742b101e1da38d3a560a9cac5e1830560e5</guid>
-      <pubDate>Mon, 23 Nov 2026 22:27:16 +0000</pubDate>
     </item>
   </channel>
 </rss>

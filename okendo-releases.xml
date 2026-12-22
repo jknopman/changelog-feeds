@@ -7,7 +7,16 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:04:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:41:42 +0000</lastBuildDate>
+    <item>
+      <title>[Reviews] Choose how each review is disclosed</title>
+      <link>https://support.okendo.io/en/articles/19200590-add-disclosure-labels-to-your-reviews#okd-5deca905</link>
+      <description>Choose how each review is disclosed — You can now add a disclosure label to any review yourself, choose from: Incentivized, Gifted, Influencer, Employee, Friends &amp; Family or Giveaway. Each label shows on your review widgets with its own tooltip, so shoppers can see exactly why a review was written.
+
+(General availability (GA) / Reviews - December 2026)</description>
+      <guid isPermaLink="false">5deca905106a411492214ff13efdaa29915bef5d</guid>
+      <pubDate>Tue, 22 Dec 2026 03:41:42 +0000</pubDate>
+    </item>
     <item>
       <title>[Reviews] External rewards for reviews</title>
       <link>https://support.okendo.io/en/articles/19018589-mark-reviews-as-incentivized-when-you-reward-shoppers-outside-okendo#okd-f12f1f3b</link>
