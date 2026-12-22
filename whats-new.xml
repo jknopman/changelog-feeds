@@ -7,7 +7,25 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 17:50:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:40:12 +0000</lastBuildDate>
+    <item>
+      <title>Dynamic Content in Forms (Web &amp; In-App)</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-add-dynamic-content-to-forms#klv-241f11db</link>
+      <description>Dynamic Content in Forms (Web &amp; In-App) — Show each signed-in shopper relevant content in web and in-app forms â Add profile properties like first name and event data like carted items to form text blocks.
+
+(Published 2026-12-22)</description>
+      <guid isPermaLink="false">241f11dbf3ef8be17254873f6221787705bac377</guid>
+      <pubDate>Tue, 22 Dec 2026 23:40:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>TikTok Shop shoppers in Klaviyo</title>
+      <link>https://www.klaviyo.com/whats-new#klv-263e953a</link>
+      <description>TikTok Shop shoppers in Klaviyo — Bring TikTok Shop buyers back with email â Sync TikTok Shop shoppers, segments, products, and activity into Klaviyo to send welcome, abandoned cart, post-purchase, and campaign emails. Reach out to your Klaviyo contact to learn more.
+
+(Published 2026-12-22)</description>
+      <guid isPermaLink="false">263e953a311a1fcb54510f2ae17757b7c8265498</guid>
+      <pubDate>Tue, 22 Dec 2026 23:40:11 +0000</pubDate>
+    </item>
     <item>
       <title>Product Recommendation Improvements</title>
       <link>https://help.klaviyo.com/hc/en-us/articles/115005082787-How-to-use-product-feeds-and-recommendations#klv-ec555489</link>
@@ -27,6 +45,15 @@
       <pubDate>Mon, 21 Dec 2026 20:04:02 +0000</pubDate>
     </item>
     <item>
+      <title>Build a form A/B test with Composer</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/getting-started-with-composer#klv-dd7f0f1f</link>
+      <description>Build a form A/B test with Composer — Run more sign-up form tests with less setup â Ask Composer to write on-brand variations, set the traffic split, and save them to your form's draft test for review.
+
+(Published 2026-12-21)</description>
+      <guid isPermaLink="false">dd7f0f1f0d4ac972e7572db57eb92e3d40905a88</guid>
+      <pubDate>Tue, 22 Dec 2026 23:40:10 +0000</pubDate>
+    </item>
+    <item>
       <title>Find broken blocks in the drag-and-drop editor</title>
       <link>https://help.klaviyo.com/hc/en-us/articles/4402386684187-Troubleshooting-email-template-error-messages#klv-29b72b7e</link>
       <description>Find broken blocks in the drag-and-drop editor — Fix broken personalization in drag-and-drop emails faster â View every broken tag or variable in the new Alerts panel and jump straight to the block that needs fixing.
@@ -36,8 +63,26 @@
       <pubDate>Mon, 21 Dec 2026 20:04:01 +0000</pubDate>
     </item>
     <item>
+      <title>Sentiment routing rules in Helpdesk</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/44439107908635-How-to-Configure-Advanced-Routing-Rules-in-Klaviyo-Helpdesk#klv-2b5dfa87</link>
+      <description>Sentiment routing rules in Helpdesk — Get urgent shoppers to the right team without manual triage â Route tickets and Customer Agent handoffs on sentiment with Helpdesk routing rules.
+
+(Published 2026-12-21)</description>
+      <guid isPermaLink="false">2b5dfa878a2c9d25f9f75e185a23680ef630a77c</guid>
+      <pubDate>Tue, 22 Dec 2026 23:40:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Profile activity in form analytics</title>
+      <link>https://www.klaviyo.com/whats-new#klv-6933685b</link>
+      <description>Profile activity in form analytics — Know exactly who engages with your sign-up forms â Track which profiles viewed, clicked, or submitted each form, then open any profile or export the full list.
+
+(Published 2026-12-21)</description>
+      <guid isPermaLink="false">6933685be76035bed6adcf1f09c6fb081be357b6</guid>
+      <pubDate>Tue, 22 Dec 2026 23:40:08 +0000</pubDate>
+    </item>
+    <item>
       <title>Activity Logs API</title>
-      <link>https://www.klaviyo.com/whats-new#klv-50b144f8</link>
+      <link>https://help.klaviyo.com/hc/en-us/articles/34603509978907-Understanding-in-app-forms#klv-50b144f8</link>
       <description>Activity Logs API — Debug integrations faster without clicking through the app â Use the Activity Logs API and Klaviyo MCP Server to list recent API calls, find failures, and report usage metrics.
 
 (Published 2026-12-21)</description>
@@ -54,6 +99,15 @@
       <pubDate>Mon, 21 Dec 2026 20:04:00 +0000</pubDate>
     </item>
     <item>
+      <title>Smarter Flow Filters</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/115002779051-Understanding-flow-triggers-and-filters#klv-ca7a2de2</link>
+      <description>Smarter Flow Filters — Build flow filters with less guesswork â Use the same builder as segments for trigger filters, splits, and message filters, with clear AND/OR groups and more event operators.
+
+(Published 2026-12-21)</description>
+      <guid isPermaLink="false">ca7a2de20ff9f1928222ba010ef50e3ae330a3fa</guid>
+      <pubDate>Tue, 22 Dec 2026 23:40:07 +0000</pubDate>
+    </item>
+    <item>
       <title>Composer Per User Budgets</title>
       <link>https://help.klaviyo.com/hc/en-us/articles/how-your-composer-billing-plan-works#klv-24517d29</link>
       <description>Composer Per User Budgets — Keep shared Composer credits from running out early â Set an AI credit budget for each user per billing cycle, one at a time or in bulk.
@@ -61,6 +115,69 @@
 (Published 2026-12-21)</description>
       <guid isPermaLink="false">24517d29a396fe850b087af449740586ffc7c677</guid>
       <pubDate>Mon, 21 Dec 2026 20:03:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>CC/Forward Support in Helpdesk</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-cc-recipients-and-forward-tickets-in-helpdesk#klv-01aea35c</link>
+      <description>CC/Forward Support in Helpdesk — Loop in carriers and suppliers without leaving the ticket â Cc partners on email replies and forward any message from any channel, with every forward logged on the ticket timeline.
+
+(Published 2026-12-21)</description>
+      <guid isPermaLink="false">01aea35cca4ee905ea9e9e4f8f4b2198d6c3ad41</guid>
+      <pubDate>Tue, 22 Dec 2026 23:40:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>Personalized Content for RCS Rich Cards</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/tailor-sms-flow-messages-with-personalized-content#klv-52282fa6</link>
+      <description>Personalized Content for RCS Rich Cards — Make every RCS card feel written for each recipient â Use Personalized Content to tailor card titles, text, button labels, and suggested replies in flows and campaigns.
+
+(Published 2026-12-21)</description>
+      <guid isPermaLink="false">52282fa6be313a0e401067487fb5641066f0d8a6</guid>
+      <pubDate>Tue, 22 Dec 2026 23:40:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Automate the appointment journey in Wix</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-use-wix-bookings-data-in-klaviyo#klv-c2d02dc0</link>
+      <description>Automate the appointment journey in Wix — Automate the appointment journey â Trigger Wix Bookings flows when customers book, reschedule, or cancel, and personalize reminders and rebooking offers with synced booking details.
+
+(Published 2026-12-21)</description>
+      <guid isPermaLink="false">c2d02dc0a681f6de2abb36d38a9def3de9444f3a</guid>
+      <pubDate>Tue, 22 Dec 2026 23:40:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>Two-way profile sync with Wix Contacts</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/6202669053723-Getting-started-with-Wix#klv-c9111a11</link>
+      <description>Two-way profile sync with Wix Contacts — Keep Wix and Klaviyo customer data consistent automatically â Sync profile names, emails, phone numbers, and email consent in both directions between Klaviyo and Wix Contacts.
+
+(Published 2026-12-21)</description>
+      <guid isPermaLink="false">c9111a117de9f90fc7d0b8af8b0f4fb09f3e6b8d</guid>
+      <pubDate>Tue, 22 Dec 2026 23:40:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>Rate and Improve Customer Service conversations with Composer</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-review-customer-agent-conversations#klv-f0ec37df</link>
+      <description>Rate and Improve Customer Service conversations with Composer — Fix bad Customer Agent replies at their source â Rate a conversation, note what went wrong, and click Improve so Composer pinpoints the likely cause and proposes the smallest fix.
+
+(Published 2026-12-21)</description>
+      <guid isPermaLink="false">f0ec37dfe2ee4fa1834d781e85b4c99dfc553f33</guid>
+      <pubDate>Tue, 22 Dec 2026 23:40:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>Connector upgrades for Customer Agent</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/getting-started-with-customer-agent#klv-253fb383</link>
+      <description>Connector upgrades for Customer Agent — Resolve more loyalty, product, stock, and returns questions without a handoff â Connect Okendo, LoyaltyLion, Rebuy, Shopify, and Swap Returns to Customer Agent from the new Connectors page.
+
+(Published 2026-12-21)</description>
+      <guid isPermaLink="false">253fb383c3337be9a59803c07c1d0464fa7f4374</guid>
+      <pubDate>Tue, 22 Dec 2026 23:40:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Custom CSS &amp; HTML in Forms</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-use-custom-css-in-sign-up-forms#klv-0bc73383</link>
+      <description>Custom CSS &amp; HTML in Forms — Build polished, on-brand sign-up forms â Use custom CSS to fine-tune line height and spacing, and add HTML blocks for tables, lists, images, and links.
+
+(Published 2026-12-21)</description>
+      <guid isPermaLink="false">0bc73383ceb0086bf60567b0676da2d0466ad20f</guid>
+      <pubDate>Tue, 22 Dec 2026 23:40:00 +0000</pubDate>
     </item>
     <item>
       <title>Toast Catalogs available in Object Blocks and Feeds</title>
@@ -430,123 +547,6 @@
 (Published 2026-12-03)</description>
       <guid isPermaLink="false">4896b477794f71298bfaffc85ca8290437617d7f</guid>
       <pubDate>Fri, 04 Dec 2026 19:36:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Send videos and PDFs over WhatsApp from Helpdesk</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/44437464852379-Klaviyo-Helpdesk-How-to-send-and-receive-media-in-a-ticket#klv-3b83ee44</link>
-      <description>Send videos and PDFs over WhatsApp from Helpdesk — Resolve WhatsApp support requests without switching channels â Send return labels, invoices, and how-to videos as PDFs and MP4s directly in Helpdesk replies.
-
-(Published 2026-12-03)</description>
-      <guid isPermaLink="false">3b83ee449498d291e7fff143d6ac592487da0fcf</guid>
-      <pubDate>Fri, 04 Dec 2026 19:36:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Audience locks closer to Send when determining recipients at send time</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/22501501263899-How-to-change-when-a-campaign-s-recipients-are-determined#klv-77a2e127</link>
-      <description>Audience locks closer to Send when determining recipients at send time — Reach more recent sign-ups and segment members â Use Determine recipients at send time, which now locks audiences up to 1 hour before sending, not 2.
-
-(Published 2026-12-02)</description>
-      <guid isPermaLink="false">77a2e127cf77e77ece8de316c702a03e9ce9bc2b</guid>
-      <pubDate>Fri, 04 Dec 2026 08:42:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rich text macros for Helpdesk</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/360059002271-Guide-to-Klaviyo-Helpdesk#klv-77618d87</link>
-      <description>Rich text macros for Helpdesk — Send clearer support replies faster â Add links, images, and formatting to Helpdesk macros for email, then type / to insert any macro without leaving the keyboard.
-
-(Published 2026-12-01)</description>
-      <guid isPermaLink="false">77618d873b63bdb8f48d40ab477c7973c655828f</guid>
-      <pubDate>Wed, 02 Dec 2026 08:29:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Knowledge page updates for Customer Agent</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/getting-started-with-customer-agent#klv-d1c8f031</link>
-      <description>Knowledge page updates for Customer Agent — Keep Customer Agent answers accurate and up to date â Search, filter, and audit indexed files, website crawls, and custom snippets, and see how often each source gets cited.
-
-(Published 2026-11-30)</description>
-      <guid isPermaLink="false">d1c8f031022bb6f89c1da0e4948bc632507fc112</guid>
-      <pubDate>Mon, 30 Nov 2026 23:55:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>Shopify anonymous backfill support</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/17928628922395-Understand-Klaviyo-s-anonymous-visitor-activity-backfill#klv-2966e98e</link>
-      <description>Shopify anonymous backfill support — Catch more carts in your segments and flows â Backfill anonymous Shopify Added to Cart events to profiles once shoppers sign up via a Klaviyo form or message link.
-
-(Published 2026-11-25)</description>
-      <guid isPermaLink="false">2966e98e59c98bacbf067e46c77683ccb47f9c5d</guid>
-      <pubDate>Mon, 30 Nov 2026 23:55:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>Organization prefix on French SMS update</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/26909154035611-Understanding-the-SMS-organizational-prefix#klv-a6e8c682</link>
-      <description>Organization prefix on French SMS update — Fit more into every French SMS and avoid extra segments â Send to France without a forced organization prefix, because your branded sender ID already identifies your brand.
-
-(Published 2026-11-25)</description>
-      <guid isPermaLink="false">a6e8c6827c3a8f785f76fceaad5ec05190ac11dd</guid>
-      <pubDate>Mon, 30 Nov 2026 23:55:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>Composer Mobile App iOS and Android 1.3: Set up, Brand Kits and Approvals</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-chat-with-composer-in-the-app#klv-5199b9db</link>
-      <description>Composer Mobile App iOS and Android 1.3: Set up, Brand Kits and Approvals — Composer mobile 1.3 is live on iOS and Android, and setting up a new account is now a quick chat. While you chat, Composer builds a brand kit from your website and saves it to Artifacts as a brand guidelines document. You can also approve any type of object, including form and Customer Hub proposals, from one bar at the bottom of the screen.
-
-(Published 2026-11-23)</description>
-      <guid isPermaLink="false">5199b9db551b44335e292f6caec89bb95340e295</guid>
-      <pubDate>Mon, 23 Nov 2026 22:27:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Send to Composer buttons in Artifacts</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-create-and-use-artifacts-in-composer#klv-5030bec2</link>
-      <description>Send to Composer buttons in Artifacts — Now an artifact can have buttons that send a message straight to Composer. Click the button and the message goes to Composer, so you go from seeing the problem to fixing it without copy-pasting anything.
-
-(Published 2026-11-23)</description>
-      <guid isPermaLink="false">5030bec251c3d865eb5197d32463789bdb078dd2</guid>
-      <pubDate>Mon, 23 Nov 2026 22:27:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Artifact storage in Composer</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-create-and-use-artifacts-in-composer#klv-8070ab7b</link>
-      <description>Artifact storage in Composer — Anything people add or change in an artifact gets saved, everyone who opens it sees the same thing, and Composer can read and write to it too. Artifacts can become things you use every day, on your own or with your team.
-
-(Published 2026-11-23)</description>
-      <guid isPermaLink="false">8070ab7bdc2b464f4c787d739a88761335420134</guid>
-      <pubDate>Mon, 23 Nov 2026 22:27:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>Artifact Library in Composer</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-create-and-use-artifacts-in-composer#klv-d47f67a8</link>
-      <description>Artifact Library in Composer — Composer now has a library where you can browse artifacts and see what each one is made of: which connectors it uses, whether its data is live, whether it uses storage, and what kind of artifact it is (slides, dashboard and so on).
-
-(Published 2026-11-23)</description>
-      <guid isPermaLink="false">d47f67a89fe2867516493e6b25b08baa4f1dc4e8</guid>
-      <pubDate>Mon, 23 Nov 2026 22:27:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mindbody Integration Enhancements</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/15344283585819-Mindbody-data-reference#klv-561d1e1b</link>
-      <description>Mindbody Integration Enhancements — Personalize Mindbody messages by location and session count and keep more Mindbody members coming back by syncing memberships, appointments, classes, and contracts as custom objects.
-
-(Published 2026-11-23)</description>
-      <guid isPermaLink="false">561d1e1b066991867679a33e001d5cfc39f4d577</guid>
-      <pubDate>Mon, 30 Nov 2026 23:55:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Klaviyo Starter app in Shopify</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/115005080407-Getting-started-with-Shopify#klv-71d735c2</link>
-      <description>Klaviyo Starter app in Shopify — Manage Klaviyo without leaving your Shopify admin â Use the Klaviyo Starter app to build campaigns, flows, and forms and switch between connected accounts.
-
-(Published 2026-11-20)</description>
-      <guid isPermaLink="false">71d735c242a5d102ef95c5cbd3f0f3be08af3872</guid>
-      <pubDate>Mon, 23 Nov 2026 22:27:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>Automatic tagging with custom tags in Helpdesk</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/39692891402907-How-to-use-ticket-tagging-in-Helpdesk#klv-73ece8b7</link>
-      <description>Automatic tagging with custom tags in Helpdesk — Sort support conversations into your own categories automatically â Use Helpdesk AI to apply up to three of your custom tags alongside Klaviyo's standard tags.
-
-(Published 2026-11-20)</description>
-      <guid isPermaLink="false">73ece8b7b4a3d92ca6c6928b7bc537e26b1d3341</guid>
-      <pubDate>Mon, 23 Nov 2026 22:27:17 +0000</pubDate>
     </item>
   </channel>
 </rss>
