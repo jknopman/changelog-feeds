@@ -41,8 +41,8 @@ on both source pages.
   connection errors 4 times (5s / 20s / 60s backoff). Cloudflare 52x errors from
   either vendor usually clear within seconds. A 4xx is *not* retried — a 404
   means the page actually moved and should surface immediately.
-- **Klaviyo** entries are anchored on the `YYYY-MM-DD` date string, not CSS
-  classes. Entries without a "Learn more" link still appear (GUIDs are
+- **Klaviyo** entries are read from the JSON embedded in the page's
+  `<astro-island props>` (the `updates` list), not from the rendered markup. Entries without a "Learn more" link still appear (GUIDs are
   content-hashed, so they never collide).
 - **Okendo** has no per-entry dates — entries are grouped under month headers,
   so pubDate is month-level and ordering follows the page. Items are titled

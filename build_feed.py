@@ -2,16 +2,14 @@
 """
 Generate an RSS 2.0 feed from Klaviyo's "What's New" page.
 
-Structure, verified against the live DOM: every changelog entry is an
-<article class="card"> containing
+The page is an Astro site. The visible list only renders the ~20 newest
+entries, but the component behind it (<astro-island props="...">) carries the
+complete list as JSON under "updates". Each update has
 
-    h3.title          the entry title
-    time.date         YYYY-MM-DD
-    div.description   the blurb
-    a[href]           optional "Learn more" target
+    title, date (YYYY-MM-DD), summary, learnMoreUrl (optional)
 
-The marketing "Highlights" blocks at the top of the page do not use
-article.card, so this selector needs no extra exclusion list.
+We read that JSON rather than the rendered markup: it is complete, and it does
+not depend on CSS class names, which are regenerated on every Klaviyo deploy.
 
 Two non-obvious details:
 
@@ -25,6 +23,7 @@ Two non-obvious details:
 """
 
 import hashlib
+import json
 import re
 import sys
 from datetime import datetime, timezone
@@ -47,34 +46,57 @@ def clean(text):
     return re.sub(r"\s+", " ", text or "").strip()
 
 
-def _field(card, selector):
-    el = card.select_one(selector)
-    return clean(el.get_text()) if el else ""
+def _decode(value):
+    """Undo Astro's prop serialization, where every value is a [type, data]
+    pair: 0 = plain value or object, 1 = array. Other types (dates, maps, ...)
+    are not used by the fields we read, so their data passes through as is."""
+    if not (isinstance(value, list) and len(value) == 2):
+        return value
+    kind, data = value
+    if kind == 1:
+        return [_decode(v) for v in data]
+    if kind == 0 and isinstance(data, dict):
+        return {k: _decode(v) for k, v in data.items()}
+    return data
+
+
+def _updates(soup):
+    """Return the raw update dicts from the changelog component, or []."""
+    for island in soup.select("astro-island[props]"):
+        try:
+            props = json.loads(island["props"])
+        except json.JSONDecodeError:
+            continue
+        if not isinstance(props, dict):
+            continue
+        updates = _decode(props.get("updates"))
+        if isinstance(updates, list) and updates:
+            return [u for u in updates if isinstance(u, dict)]
+    return []
 
 
 def parse(html):
     soup = BeautifulSoup(html, "lxml")
     entries, seen = [], set()
 
-    for card in soup.select("article.card"):
-        date = _field(card, ".date")
+    for update in _updates(soup):
+        date = clean(update.get("date"))
         if not DATE_RE.match(date):
             continue  # not a dated changelog entry
-        title = _field(card, ".title")
+        title = clean(update.get("title"))
         if not title:
             continue
         key = (title.lower(), date)
         if key in seen:
             continue
         seen.add(key)
-        anchor = card.select_one("a[href]")
-        href = anchor["href"] if anchor else None
+        href = update.get("learnMoreUrl")
         if href and not href.startswith("http"):
             href = None
         entries.append({
             "title": title,
             "date": date,
-            "description": _field(card, ".description"),
+            "description": clean(update.get("summary")),
             "link": href,
         })
 
