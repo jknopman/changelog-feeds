@@ -7,7 +7,43 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 17:44:25 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 19:13:48 +0000</lastBuildDate>
+    <item>
+      <title>Object Feeds and Object Blocks</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/getting-started-with-object-feeds#klv-369cc3ef</link>
+      <description>Object Feeds and Object Blocks — Show every recipient relevant services, locations, or classes in email â Build object feeds from any custom object and add them to templates with object blocks that refresh automatically.
+
+(Published 2026-12-29)</description>
+      <guid isPermaLink="false">369cc3ef0de5623fb5a5ffb788808a735a781a33</guid>
+      <pubDate>Wed, 30 Dec 2026 19:13:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Display limit and frequency enhancements in Forms</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/4413544555547-Understanding-targeting-and-behavior-settings-for-sign-up-forms#klv-03cc2de8</link>
+      <description>Display limit and frequency enhancements in Forms — Keep sign-up forms from overwhelming shoppers â Cap displays per device, set wait times in minutes, hours, or days, and stop showing web and in-app forms once someone engages.
+
+(Published 2026-12-24)</description>
+      <guid isPermaLink="false">03cc2de82b7484db0afa63f9b70086af8f2824a2</guid>
+      <pubDate>Wed, 30 Dec 2026 19:13:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Message Inbox</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/understanding-message-inbox#klv-d1250edc</link>
+      <description>Message Inbox — Give app users more chances to act on push messages after they disappear â Save push notifications to an in-app inbox with Klaviyo's SDK while your team designs the inbox screen.
+
+(Published 2026-12-24)</description>
+      <guid isPermaLink="false">d1250edc2589eb568f3662f2bb3cdf8c8870f2f3</guid>
+      <pubDate>Wed, 30 Dec 2026 19:13:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>Organizations</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/what-is-an-organization#klv-c7bd49e8</link>
+      <description>Organizations — Run every brand as one business â Link all your Klaviyo accounts to one organization to manage access, see cross-brand shoppers, and track billing from a single view.
+
+(Published 2026-12-22)</description>
+      <guid isPermaLink="false">c7bd49e8856ba11eb99a7f4fb19bc316ab857695</guid>
+      <pubDate>Wed, 30 Dec 2026 19:13:45 +0000</pubDate>
+    </item>
     <item>
       <title>Dynamic Content in Forms (Web &amp; In-App)</title>
       <link>https://help.klaviyo.com/hc/en-us/articles/how-to-add-dynamic-content-to-forms#klv-241f11db</link>
@@ -27,94 +63,13 @@
       <pubDate>Tue, 22 Dec 2026 23:40:11 +0000</pubDate>
     </item>
     <item>
-      <title>Product Recommendation Improvements</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/115005082787-How-to-use-product-feeds-and-recommendations#klv-ec555489</link>
-      <description>Product Recommendation Improvements — Product recommendations now go past the product to the variant. For each shopper, Klaviyo picks the size and color they're most likely to buy, and only from what's in stock, so the item you show is one they can order right now. It works across email, SMS and onsite, in the product feeds you already use.
+      <title>Automate the appointment journey in Wix</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-use-wix-bookings-data-in-klaviyo#klv-c2d02dc0</link>
+      <description>Automate the appointment journey in Wix — Automate the appointment journey â Trigger Wix Bookings flows when customers book, reschedule, or cancel, and personalize reminders and rebooking offers with synced booking details.
 
 (Published 2026-12-21)</description>
-      <guid isPermaLink="false">ec555489e878d336655d6dddd95bb5150c71019f</guid>
-      <pubDate>Mon, 21 Dec 2026 20:04:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Personalization Lift Reporting</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/33789259613595-Getting-started-with-Personalization#klv-e1427bc4</link>
-      <description>Personalization Lift Reporting — Personalization now shows its own results. Personalized Send Time, Audience Optimization and Personalized Content are each measured against a shared holdout group. You can see how each one moves opens, clicks, orders and unsubscribes, spot what's working and scale it. Each result appears once there's enough data to call it.
-
-(Published 2026-12-21)</description>
-      <guid isPermaLink="false">e1427bc40b1e5aa08bb6f125312721b92ec59efc</guid>
-      <pubDate>Mon, 21 Dec 2026 20:04:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>Build a form A/B test with Composer</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/getting-started-with-composer#klv-dd7f0f1f</link>
-      <description>Build a form A/B test with Composer — Run more sign-up form tests with less setup â Ask Composer to write on-brand variations, set the traffic split, and save them to your form's draft test for review.
-
-(Published 2026-12-21)</description>
-      <guid isPermaLink="false">dd7f0f1f0d4ac972e7572db57eb92e3d40905a88</guid>
-      <pubDate>Tue, 22 Dec 2026 23:40:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>Find broken blocks in the drag-and-drop editor</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/4402386684187-Troubleshooting-email-template-error-messages#klv-29b72b7e</link>
-      <description>Find broken blocks in the drag-and-drop editor — Fix broken personalization in drag-and-drop emails faster â View every broken tag or variable in the new Alerts panel and jump straight to the block that needs fixing.
-
-(Published 2026-12-21)</description>
-      <guid isPermaLink="false">29b72b7ee438f39b7ddc94f9ea29dd4c2dba9b72</guid>
-      <pubDate>Mon, 21 Dec 2026 20:04:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sentiment routing rules in Helpdesk</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/44439107908635-How-to-Configure-Advanced-Routing-Rules-in-Klaviyo-Helpdesk#klv-2b5dfa87</link>
-      <description>Sentiment routing rules in Helpdesk — Get urgent shoppers to the right team without manual triage â Route tickets and Customer Agent handoffs on sentiment with Helpdesk routing rules.
-
-(Published 2026-12-21)</description>
-      <guid isPermaLink="false">2b5dfa878a2c9d25f9f75e185a23680ef630a77c</guid>
-      <pubDate>Tue, 22 Dec 2026 23:40:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Profile activity in form analytics</title>
-      <link>https://www.klaviyo.com/whats-new#klv-6933685b</link>
-      <description>Profile activity in form analytics — Know exactly who engages with your sign-up forms â Track which profiles viewed, clicked, or submitted each form, then open any profile or export the full list.
-
-(Published 2026-12-21)</description>
-      <guid isPermaLink="false">6933685be76035bed6adcf1f09c6fb081be357b6</guid>
-      <pubDate>Tue, 22 Dec 2026 23:40:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>Activity Logs API</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/34603509978907-Understanding-in-app-forms#klv-50b144f8</link>
-      <description>Activity Logs API — Debug integrations faster without clicking through the app â Use the Activity Logs API and Klaviyo MCP Server to list recent API calls, find failures, and report usage metrics.
-
-(Published 2026-12-21)</description>
-      <guid isPermaLink="false">50b144f8f57b4b0bf0dc2c4de2065d41a00c0310</guid>
-      <pubDate>Tue, 22 Dec 2026 03:41:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>Kiosk mode in Forms and Web</title>
-      <link>https://www.klaviyo.com/whats-new#klv-dc007234</link>
-      <description>Kiosk mode in Forms and Web — Count every shared-tablet sign-up as its own person â Turn on kiosk mode so each in-store or event sign-up gets its own form events and triggers your flows.
-
-(Published 2026-12-21)</description>
-      <guid isPermaLink="false">dc007234f2b6f39bd3fe8776277cb4872b7f5bd7</guid>
-      <pubDate>Mon, 21 Dec 2026 20:04:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Smarter Flow Filters</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/115002779051-Understanding-flow-triggers-and-filters#klv-ca7a2de2</link>
-      <description>Smarter Flow Filters — Build flow filters with less guesswork â Use the same builder as segments for trigger filters, splits, and message filters, with clear AND/OR groups and more event operators.
-
-(Published 2026-12-21)</description>
-      <guid isPermaLink="false">ca7a2de20ff9f1928222ba010ef50e3ae330a3fa</guid>
-      <pubDate>Tue, 22 Dec 2026 23:40:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>Composer Per User Budgets</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/how-your-composer-billing-plan-works#klv-24517d29</link>
-      <description>Composer Per User Budgets — Keep shared Composer credits from running out early â Set an AI credit budget for each user per billing cycle, one at a time or in bulk.
-
-(Published 2026-12-21)</description>
-      <guid isPermaLink="false">24517d29a396fe850b087af449740586ffc7c677</guid>
-      <pubDate>Mon, 21 Dec 2026 20:03:59 +0000</pubDate>
+      <guid isPermaLink="false">c2d02dc0a681f6de2abb36d38a9def3de9444f3a</guid>
+      <pubDate>Tue, 22 Dec 2026 23:40:04 +0000</pubDate>
     </item>
     <item>
       <title>CC/Forward Support in Helpdesk</title>
@@ -126,24 +81,6 @@
       <pubDate>Tue, 22 Dec 2026 23:40:06 +0000</pubDate>
     </item>
     <item>
-      <title>Personalized Content for RCS Rich Cards</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/tailor-sms-flow-messages-with-personalized-content#klv-52282fa6</link>
-      <description>Personalized Content for RCS Rich Cards — Make every RCS card feel written for each recipient â Use Personalized Content to tailor card titles, text, button labels, and suggested replies in flows and campaigns.
-
-(Published 2026-12-21)</description>
-      <guid isPermaLink="false">52282fa6be313a0e401067487fb5641066f0d8a6</guid>
-      <pubDate>Tue, 22 Dec 2026 23:40:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>Automate the appointment journey in Wix</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-use-wix-bookings-data-in-klaviyo#klv-c2d02dc0</link>
-      <description>Automate the appointment journey in Wix — Automate the appointment journey â Trigger Wix Bookings flows when customers book, reschedule, or cancel, and personalize reminders and rebooking offers with synced booking details.
-
-(Published 2026-12-21)</description>
-      <guid isPermaLink="false">c2d02dc0a681f6de2abb36d38a9def3de9444f3a</guid>
-      <pubDate>Tue, 22 Dec 2026 23:40:04 +0000</pubDate>
-    </item>
-    <item>
       <title>Two-way profile sync with Wix Contacts</title>
       <link>https://help.klaviyo.com/hc/en-us/articles/6202669053723-Getting-started-with-Wix#klv-c9111a11</link>
       <description>Two-way profile sync with Wix Contacts — Keep Wix and Klaviyo customer data consistent automatically â Sync profile names, emails, phone numbers, and email consent in both directions between Klaviyo and Wix Contacts.
@@ -151,15 +88,6 @@
 (Published 2026-12-21)</description>
       <guid isPermaLink="false">c9111a117de9f90fc7d0b8af8b0f4fb09f3e6b8d</guid>
       <pubDate>Tue, 22 Dec 2026 23:40:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rate and Improve Customer Service conversations with Composer</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-review-customer-agent-conversations#klv-f0ec37df</link>
-      <description>Rate and Improve Customer Service conversations with Composer — Fix bad Customer Agent replies at their source â Rate a conversation, note what went wrong, and click Improve so Composer pinpoints the likely cause and proposes the smallest fix.
-
-(Published 2026-12-21)</description>
-      <guid isPermaLink="false">f0ec37dfe2ee4fa1834d781e85b4c99dfc553f33</guid>
-      <pubDate>Tue, 22 Dec 2026 23:40:02 +0000</pubDate>
     </item>
     <item>
       <title>Connector upgrades for Customer Agent</title>
@@ -171,6 +99,78 @@
       <pubDate>Tue, 22 Dec 2026 23:40:01 +0000</pubDate>
     </item>
     <item>
+      <title>Sentiment routing rules in Helpdesk</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/44439107908635-How-to-Configure-Advanced-Routing-Rules-in-Klaviyo-Helpdesk#klv-2b5dfa87</link>
+      <description>Sentiment routing rules in Helpdesk — Get urgent shoppers to the right team without manual triage â Route tickets and Customer Agent handoffs on sentiment with Helpdesk routing rules.
+
+(Published 2026-12-21)</description>
+      <guid isPermaLink="false">2b5dfa878a2c9d25f9f75e185a23680ef630a77c</guid>
+      <pubDate>Tue, 22 Dec 2026 23:40:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Activity Logs API</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/34603509978907-Understanding-in-app-forms#klv-50b144f8</link>
+      <description>Activity Logs API — Debug integrations faster without clicking through the app â Use the Activity Logs API and Klaviyo MCP Server to list recent API calls, find failures, and report usage metrics.
+
+(Published 2026-12-21)</description>
+      <guid isPermaLink="false">50b144f8f57b4b0bf0dc2c4de2065d41a00c0310</guid>
+      <pubDate>Tue, 22 Dec 2026 03:41:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Rate and Improve Customer Service conversations with Composer</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-review-customer-agent-conversations#klv-f0ec37df</link>
+      <description>Rate and Improve Customer Service conversations with Composer — Fix bad Customer Agent replies at their source â Rate a conversation, note what went wrong, and click Improve so Composer pinpoints the likely cause and proposes the smallest fix.
+
+(Published 2026-12-21)</description>
+      <guid isPermaLink="false">f0ec37dfe2ee4fa1834d781e85b4c99dfc553f33</guid>
+      <pubDate>Tue, 22 Dec 2026 23:40:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>Find broken blocks in the drag-and-drop editor</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/4402386684187-Troubleshooting-email-template-error-messages#klv-29b72b7e</link>
+      <description>Find broken blocks in the drag-and-drop editor — Fix broken personalization in drag-and-drop emails faster â View every broken tag or variable in the new Alerts panel and jump straight to the block that needs fixing.
+
+(Published 2026-12-21)</description>
+      <guid isPermaLink="false">29b72b7ee438f39b7ddc94f9ea29dd4c2dba9b72</guid>
+      <pubDate>Mon, 21 Dec 2026 20:04:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Personalized Content for RCS Rich Cards</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/tailor-sms-flow-messages-with-personalized-content#klv-52282fa6</link>
+      <description>Personalized Content for RCS Rich Cards — Make every RCS card feel written for each recipient â Use Personalized Content to tailor card titles, text, button labels, and suggested replies in flows and campaigns.
+
+(Published 2026-12-21)</description>
+      <guid isPermaLink="false">52282fa6be313a0e401067487fb5641066f0d8a6</guid>
+      <pubDate>Tue, 22 Dec 2026 23:40:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Profile activity in form analytics</title>
+      <link>https://www.klaviyo.com/whats-new#klv-6933685b</link>
+      <description>Profile activity in form analytics — Know exactly who engages with your sign-up forms â Track which profiles viewed, clicked, or submitted each form, then open any profile or export the full list.
+
+(Published 2026-12-21)</description>
+      <guid isPermaLink="false">6933685be76035bed6adcf1f09c6fb081be357b6</guid>
+      <pubDate>Tue, 22 Dec 2026 23:40:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Build a form A/B test with Composer</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/getting-started-with-composer#klv-dd7f0f1f</link>
+      <description>Build a form A/B test with Composer — Run more sign-up form tests with less setup â Ask Composer to write on-brand variations, set the traffic split, and save them to your form's draft test for review.
+
+(Published 2026-12-21)</description>
+      <guid isPermaLink="false">dd7f0f1f0d4ac972e7572db57eb92e3d40905a88</guid>
+      <pubDate>Tue, 22 Dec 2026 23:40:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kiosk mode in Forms and Web</title>
+      <link>https://www.klaviyo.com/whats-new#klv-dc007234</link>
+      <description>Kiosk mode in Forms and Web — Count every shared-tablet sign-up as its own person â Turn on kiosk mode so each in-store or event sign-up gets its own form events and triggers your flows.
+
+(Published 2026-12-21)</description>
+      <guid isPermaLink="false">dc007234f2b6f39bd3fe8776277cb4872b7f5bd7</guid>
+      <pubDate>Mon, 21 Dec 2026 20:04:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Custom CSS &amp; HTML in Forms</title>
       <link>https://help.klaviyo.com/hc/en-us/articles/how-to-use-custom-css-in-sign-up-forms#klv-0bc73383</link>
       <description>Custom CSS &amp; HTML in Forms — Build polished, on-brand sign-up forms â Use custom CSS to fine-tune line height and spacing, and add HTML blocks for tables, lists, images, and links.
@@ -178,6 +178,42 @@
 (Published 2026-12-21)</description>
       <guid isPermaLink="false">0bc73383ceb0086bf60567b0676da2d0466ad20f</guid>
       <pubDate>Tue, 22 Dec 2026 23:40:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Personalization Lift Reporting</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/33789259613595-Getting-started-with-Personalization#klv-e1427bc4</link>
+      <description>Personalization Lift Reporting — Personalization now shows its own results. Personalized Send Time, Audience Optimization and Personalized Content are each measured against a shared holdout group. You can see how each one moves opens, clicks, orders and unsubscribes, spot what's working and scale it. Each result appears once there's enough data to call it.
+
+(Published 2026-12-21)</description>
+      <guid isPermaLink="false">e1427bc40b1e5aa08bb6f125312721b92ec59efc</guid>
+      <pubDate>Mon, 21 Dec 2026 20:04:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>Product Recommendation Improvements</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/115005082787-How-to-use-product-feeds-and-recommendations#klv-ec555489</link>
+      <description>Product Recommendation Improvements — Product recommendations now go past the product to the variant. For each shopper, Klaviyo picks the size and color they're most likely to buy, and only from what's in stock, so the item you show is one they can order right now. It works across email, SMS and onsite, in the product feeds you already use.
+
+(Published 2026-12-21)</description>
+      <guid isPermaLink="false">ec555489e878d336655d6dddd95bb5150c71019f</guid>
+      <pubDate>Mon, 21 Dec 2026 20:04:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>Composer Per User Budgets</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/how-your-composer-billing-plan-works#klv-24517d29</link>
+      <description>Composer Per User Budgets — Keep shared Composer credits from running out early â Set an AI credit budget for each user per billing cycle, one at a time or in bulk.
+
+(Published 2026-12-21)</description>
+      <guid isPermaLink="false">24517d29a396fe850b087af449740586ffc7c677</guid>
+      <pubDate>Mon, 21 Dec 2026 20:03:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Smarter Flow Filters</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/115002779051-Understanding-flow-triggers-and-filters#klv-ca7a2de2</link>
+      <description>Smarter Flow Filters — Build flow filters with less guesswork â Use the same builder as segments for trigger filters, splits, and message filters, with clear AND/OR groups and more event operators.
+
+(Published 2026-12-21)</description>
+      <guid isPermaLink="false">ca7a2de20ff9f1928222ba010ef50e3ae330a3fa</guid>
+      <pubDate>Tue, 22 Dec 2026 23:40:07 +0000</pubDate>
     </item>
     <item>
       <title>Toast Catalogs available in Object Blocks and Feeds</title>
@@ -198,15 +234,6 @@
       <pubDate>Fri, 18 Dec 2026 22:38:38 +0000</pubDate>
     </item>
     <item>
-      <title>Routines in Composer</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-create-and-manage-routines-in-composer#klv-a288277b</link>
-      <description>Routines in Composer — Put recurring marketing work on autopilot. Tell Composer what to do, when to do it, and which connected tools to use, and it runs in the background on your schedule. You don't have to prompt it again each time. Get a weekly performance rundown, check the health of your live flows, QA campaigns before they send, or find revenue you're leaving on the table.
-
-(Published 2026-12-16)</description>
-      <guid isPermaLink="false">a288277b00083ca5f84af57778d7e9ae5503b025</guid>
-      <pubDate>Wed, 16 Dec 2026 20:09:33 +0000</pubDate>
-    </item>
-    <item>
       <title>Translations with Composer</title>
       <link>https://help.klaviyo.com/hc/en-us/articles/troubleshooting-smart-translations#klv-46ddd2ee</link>
       <description>Translations with Composer — For brands that translate their messages, Composer can read and edit the copy for each language, refresh translations that are out of date, remove a language, manage glossary and do-not-translate terms, and translate images in email templates.
@@ -216,13 +243,13 @@
       <pubDate>Mon, 21 Dec 2026 20:03:57 +0000</pubDate>
     </item>
     <item>
-      <title>Event ideas in Live Events</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/getting-started-with-live-events#klv-e9ad37fd</link>
-      <description>Event ideas in Live Events — Plan your next live event without guessing what to host â Pick an event type, location, and month to get Composer ideas based on your brand, website, and past events.
+      <title>Custom HTML Enhancement</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/4402386684187-Troubleshooting-email-template-error-messages#klv-6ddeeaac</link>
+      <description>Custom HTML Enhancement — Find and fix broken template code faster â See every syntax error, its line number, and a plain-language explanation in the HTML editor's new Alerts panel.
 
 (Published 2026-12-16)</description>
-      <guid isPermaLink="false">e9ad37fdd8e54a5447b3eb6860d033ff23f167a2</guid>
-      <pubDate>Wed, 16 Dec 2026 20:09:32 +0000</pubDate>
+      <guid isPermaLink="false">6ddeeaacfa76eb092f417343b9f322c2284e97ff</guid>
+      <pubDate>Fri, 18 Dec 2026 16:37:17 +0000</pubDate>
     </item>
     <item>
       <title>Use RFM customer groups in Personalized Content in Flows</title>
@@ -243,13 +270,13 @@
       <pubDate>Wed, 16 Dec 2026 20:09:30 +0000</pubDate>
     </item>
     <item>
-      <title>Custom HTML Enhancement</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/4402386684187-Troubleshooting-email-template-error-messages#klv-6ddeeaac</link>
-      <description>Custom HTML Enhancement — Find and fix broken template code faster â See every syntax error, its line number, and a plain-language explanation in the HTML editor's new Alerts panel.
+      <title>Event ideas in Live Events</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/getting-started-with-live-events#klv-e9ad37fd</link>
+      <description>Event ideas in Live Events — Plan your next live event without guessing what to host â Pick an event type, location, and month to get Composer ideas based on your brand, website, and past events.
 
 (Published 2026-12-16)</description>
-      <guid isPermaLink="false">6ddeeaacfa76eb092f417343b9f322c2284e97ff</guid>
-      <pubDate>Fri, 18 Dec 2026 16:37:17 +0000</pubDate>
+      <guid isPermaLink="false">e9ad37fdd8e54a5447b3eb6860d033ff23f167a2</guid>
+      <pubDate>Wed, 16 Dec 2026 20:09:32 +0000</pubDate>
     </item>
     <item>
       <title>Access Composer from Shopify Sidekick</title>
@@ -261,13 +288,13 @@
       <pubDate>Wed, 16 Dec 2026 20:09:29 +0000</pubDate>
     </item>
     <item>
-      <title>Preview and review enhancements in Campaigns</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/115005081907-How-to-preview-and-send-test-emails-in-Klaviyo#klv-9eec6beb</link>
-      <description>Preview and review enhancements in Campaigns — Check scheduled campaigns without reverting them to draft â Preview each email variation and review sending strategy, Smart Sending, and A/B test timing before and after the send.
+      <title>Routines in Composer</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-create-and-manage-routines-in-composer#klv-a288277b</link>
+      <description>Routines in Composer — Put recurring marketing work on autopilot. Tell Composer what to do, when to do it, and which connected tools to use, and it runs in the background on your schedule. You don't have to prompt it again each time. Get a weekly performance rundown, check the health of your live flows, QA campaigns before they send, or find revenue you're leaving on the table.
 
-(Published 2026-12-15)</description>
-      <guid isPermaLink="false">9eec6beb75ad4f43404ee5f31f39a08a50aee581</guid>
-      <pubDate>Wed, 16 Dec 2026 20:09:28 +0000</pubDate>
+(Published 2026-12-16)</description>
+      <guid isPermaLink="false">a288277b00083ca5f84af57778d7e9ae5503b025</guid>
+      <pubDate>Wed, 16 Dec 2026 20:09:33 +0000</pubDate>
     </item>
     <item>
       <title>Settings Enhancement</title>
@@ -277,6 +304,15 @@
 (Published 2026-12-15)</description>
       <guid isPermaLink="false">69a3d2925039e642cda321e2f4d4c1c80e63f20e</guid>
       <pubDate>Wed, 16 Dec 2026 20:09:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>Preview and review enhancements in Campaigns</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/115005081907-How-to-preview-and-send-test-emails-in-Klaviyo#klv-9eec6beb</link>
+      <description>Preview and review enhancements in Campaigns — Check scheduled campaigns without reverting them to draft â Preview each email variation and review sending strategy, Smart Sending, and A/B test timing before and after the send.
+
+(Published 2026-12-15)</description>
+      <guid isPermaLink="false">9eec6beb75ad4f43404ee5f31f39a08a50aee581</guid>
+      <pubDate>Wed, 16 Dec 2026 20:09:28 +0000</pubDate>
     </item>
     <item>
       <title>Composer Mobile App iOS and Android 1.5: Helpdesk in the app</title>
@@ -324,6 +360,24 @@
       <pubDate>Tue, 15 Dec 2026 08:18:51 +0000</pubDate>
     </item>
     <item>
+      <title>Read Receipts for Inbound WhatsApp Messages</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/42141066963355-Troubleshoot-WhatsApp-message-delivery-errors#klv-8cf0b609</link>
+      <description>Read Receipts for Inbound WhatsApp Messages — Look responsive in every WhatsApp conversation â Show blue-tick read receipts to subscribers once Klaviyo processes their inbound messages, so your number never looks unmonitored.
+
+(Published 2026-12-11)</description>
+      <guid isPermaLink="false">8cf0b6093205a2d1c026812251f8b6dbf126ab79</guid>
+      <pubDate>Tue, 15 Dec 2026 08:18:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Squarespace Integration Launch</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/getting-started-with-squarespace#klv-4853d53c</link>
+      <description>Squarespace Integration Launch — Start marketing to your Squarespace customers from day one â Connect your store in a few clicks to sync subscribers, orders, and products for abandonment flows, recommendations, and segments.
+
+(Published 2026-12-11)</description>
+      <guid isPermaLink="false">4853d53c42f73b686ff4969e1ff4b887e93f9fc5</guid>
+      <pubDate>Tue, 15 Dec 2026 08:18:48 +0000</pubDate>
+    </item>
+    <item>
       <title>Delete Old Spam</title>
       <link>https://help.klaviyo.com/hc/en-us/articles/360059002271-Guide-to-Klaviyo-Helpdesk#klv-f7b40316</link>
       <description>Delete Old Spam — Keep your Helpdesk inbox free of old spam â Clear unanswered spam tickets automatically after 90 days, and see the policy in a new Spam view banner.
@@ -342,22 +396,13 @@
       <pubDate>Tue, 15 Dec 2026 08:18:49 +0000</pubDate>
     </item>
     <item>
-      <title>Squarespace Integration Launch</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/getting-started-with-squarespace#klv-4853d53c</link>
-      <description>Squarespace Integration Launch — Start marketing to your Squarespace customers from day one â Connect your store in a few clicks to sync subscribers, orders, and products for abandonment flows, recommendations, and segments.
+      <title>Publish &amp; Un-publish Forms with Composer</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/360002049952-How-to-manage-your-sign-up-forms#klv-7c8beb07</link>
+      <description>Publish &amp; Un-publish Forms with Composer — Take sign-up forms live without leaving the chat â Ask Composer to publish or unpublish a form, running the same pre-publish checks as the form editor.
 
-(Published 2026-12-11)</description>
-      <guid isPermaLink="false">4853d53c42f73b686ff4969e1ff4b887e93f9fc5</guid>
-      <pubDate>Tue, 15 Dec 2026 08:18:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>Read Receipts for Inbound WhatsApp Messages</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/42141066963355-Troubleshoot-WhatsApp-message-delivery-errors#klv-8cf0b609</link>
-      <description>Read Receipts for Inbound WhatsApp Messages — Look responsive in every WhatsApp conversation â Show blue-tick read receipts to subscribers once Klaviyo processes their inbound messages, so your number never looks unmonitored.
-
-(Published 2026-12-11)</description>
-      <guid isPermaLink="false">8cf0b6093205a2d1c026812251f8b6dbf126ab79</guid>
-      <pubDate>Tue, 15 Dec 2026 08:18:47 +0000</pubDate>
+(Published 2026-12-10)</description>
+      <guid isPermaLink="false">7c8beb07b5e8443a7a0c3acfb87296167dd77fb9</guid>
+      <pubDate>Sat, 12 Dec 2026 03:57:41 +0000</pubDate>
     </item>
     <item>
       <title>One-tap Shop sign-ups</title>
@@ -369,15 +414,6 @@
       <pubDate>Fri, 11 Dec 2026 04:10:39 +0000</pubDate>
     </item>
     <item>
-      <title>Per User Budgets in Composer</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/getting-started-with-composer#klv-61fbdce7</link>
-      <description>Per User Budgets in Composer — Open Composer to more teammates without draining shared credits â Set an AI credit budget for each user per billing cycle and track usage with in-app meters.
-
-(Published 2026-12-10)</description>
-      <guid isPermaLink="false">61fbdce79892d8400a5ae5bdda949b6ea2c87987</guid>
-      <pubDate>Fri, 11 Dec 2026 04:10:38 +0000</pubDate>
-    </item>
-    <item>
       <title>Bulk Delete Geofences</title>
       <link>https://help.klaviyo.com/hc/en-us/articles/45194892526747-Getting-started-with-geofences#klv-f1b4467c</link>
       <description>Bulk Delete Geofences — Clean up your geofence library faster â Select and delete multiple geofences in one action instead of removing test geofences one by one.
@@ -387,15 +423,6 @@
       <pubDate>Fri, 11 Dec 2026 04:10:37 +0000</pubDate>
     </item>
     <item>
-      <title>Publish &amp; Un-publish Forms with Composer</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/360002049952-How-to-manage-your-sign-up-forms#klv-7c8beb07</link>
-      <description>Publish &amp; Un-publish Forms with Composer — Take sign-up forms live without leaving the chat â Ask Composer to publish or unpublish a form, running the same pre-publish checks as the form editor.
-
-(Published 2026-12-10)</description>
-      <guid isPermaLink="false">7c8beb07b5e8443a7a0c3acfb87296167dd77fb9</guid>
-      <pubDate>Sat, 12 Dec 2026 03:57:41 +0000</pubDate>
-    </item>
-    <item>
       <title>Mobile SDK queueing improvements</title>
       <link>https://help.klaviyo.com/hc/en-us/articles/41701832186523-How-to-set-up-iOS-universal-links-and-Android-App-Links#klv-8418a070</link>
       <description>Mobile SDK queueing improvements — Capture app events reliably on spotty networks â Flush queued events when apps background, keep requests safe through crashes, and retry failures automatically with Klaviyo's iOS and Android SDKs.
@@ -403,6 +430,15 @@
 (Published 2026-12-10)</description>
       <guid isPermaLink="false">8418a070f5493978803463eabce43e548237e33a</guid>
       <pubDate>Fri, 11 Dec 2026 04:10:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>Per User Budgets in Composer</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/getting-started-with-composer#klv-61fbdce7</link>
+      <description>Per User Budgets in Composer — Open Composer to more teammates without draining shared credits â Set an AI credit budget for each user per billing cycle and track usage with in-app meters.
+
+(Published 2026-12-10)</description>
+      <guid isPermaLink="false">61fbdce79892d8400a5ae5bdda949b6ea2c87987</guid>
+      <pubDate>Fri, 11 Dec 2026 04:10:38 +0000</pubDate>
     </item>
     <item>
       <title>On-Device Preview in In-App Forms</title>
@@ -468,13 +504,13 @@
       <pubDate>Tue, 08 Dec 2026 22:13:03 +0000</pubDate>
     </item>
     <item>
-      <title>Composer App Global Availability</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/getting-started-with-composer-from-klaviyo#klv-e44d73aa</link>
-      <description>Composer App Global Availability — Composer Mobile on iOS and Android is now live in 173 countries. More Klaviyo customers can now download the app from the App Store or Google Play and take their AI marketing agent wherever they go.
+      <title>Country-level breakdown in Forms</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/what-composer-can-analyze-and-create#klv-6c00a025</link>
+      <description>Country-level breakdown in Forms — See how your sign-up forms perform in every market â Track views and submits by visitor country on a map and run deeper analysis with Composer.
 
 (Published 2026-12-07)</description>
-      <guid isPermaLink="false">e44d73aaac2ae59128314bc5e378148abc422c09</guid>
-      <pubDate>Tue, 08 Dec 2026 00:20:12 +0000</pubDate>
+      <guid isPermaLink="false">6c00a025c57578dc8ca6a823e49ebe9561f85c07</guid>
+      <pubDate>Wed, 09 Dec 2026 07:28:54 +0000</pubDate>
     </item>
     <item>
       <title>Template Content View in Email Editor</title>
@@ -495,31 +531,13 @@
       <pubDate>Tue, 08 Dec 2026 00:20:10 +0000</pubDate>
     </item>
     <item>
-      <title>Country-level breakdown in Forms</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/what-composer-can-analyze-and-create#klv-6c00a025</link>
-      <description>Country-level breakdown in Forms — See how your sign-up forms perform in every market â Track views and submits by visitor country on a map and run deeper analysis with Composer.
+      <title>Composer App Global Availability</title>
+      <link>https://help.klaviyo.com/hc/en-us/articles/getting-started-with-composer-from-klaviyo#klv-e44d73aa</link>
+      <description>Composer App Global Availability — Composer Mobile on iOS and Android is now live in 173 countries. More Klaviyo customers can now download the app from the App Store or Google Play and take their AI marketing agent wherever they go.
 
 (Published 2026-12-07)</description>
-      <guid isPermaLink="false">6c00a025c57578dc8ca6a823e49ebe9561f85c07</guid>
-      <pubDate>Wed, 09 Dec 2026 07:28:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>Custom CSS &amp; HTML in Forms</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/360026474752-Getting-started-with-sign-up-forms#klv-81f250e9</link>
-      <description>Custom CSS &amp; HTML in Forms — Style sign-up forms exactly to your brand â Add custom CSS to fine-tune line height and letter spacing, and use HTML blocks for tables, lists, and other custom content.
-
-(Published 2026-12-04)</description>
-      <guid isPermaLink="false">81f250e97f97a4117598bb2c51a007badbde00a6</guid>
-      <pubDate>Sat, 05 Dec 2026 04:04:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>Flexible intervals for gradual sending</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/360050216012-Understanding-campaign-schedule-and-send-options#klv-d9416252</link>
-      <description>Flexible intervals for gradual sending — Control the pace of large campaigns â Send gradual batches at any interval from 1 to 60 minutes and check the estimated finish time before you schedule.
-
-(Published 2026-12-04)</description>
-      <guid isPermaLink="false">d9416252930e382c5014b17092db8b5f9024dbb6</guid>
-      <pubDate>Sat, 05 Dec 2026 04:04:52 +0000</pubDate>
+      <guid isPermaLink="false">e44d73aaac2ae59128314bc5e378148abc422c09</guid>
+      <pubDate>Tue, 08 Dec 2026 00:20:12 +0000</pubDate>
     </item>
     <item>
       <title>Audit, edit, and create in Customer Hub from Composer</title>
@@ -529,24 +547,6 @@
 (Published 2026-12-04)</description>
       <guid isPermaLink="false">58a9b4bb1b970b96386693638a4b8149dd4c0365</guid>
       <pubDate>Sat, 05 Dec 2026 04:04:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Live translation in Customer Agent and Helpdesk</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/how-to-translate-replies-in-helpdesk#klv-726cc0bc</link>
-      <description>Live translation in Customer Agent and Helpdesk — Support shoppers in any language without leaving the inbox â Translate Helpdesk tickets and replies, preview translations before sending, and read Customer Agent conversations in your own language.
-
-(Published 2026-12-03)</description>
-      <guid isPermaLink="false">726cc0bc9d91a46adb40b66f6dfdd309b0c49f1f</guid>
-      <pubDate>Fri, 04 Dec 2026 19:36:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Brand Library Redesign</title>
-      <link>https://help.klaviyo.com/hc/en-us/articles/360020651191-Brand-design-reference#klv-4896b477</link>
-      <description>Brand Library Redesign — Find and manage brand assets faster â Use the redesigned brand library on the new Brand tab to improve Composer outputs and speed up design in Klaviyo's editors.
-
-(Published 2026-12-03)</description>
-      <guid isPermaLink="false">4896b477794f71298bfaffc85ca8290437617d7f</guid>
-      <pubDate>Fri, 04 Dec 2026 19:36:29 +0000</pubDate>
     </item>
   </channel>
 </rss>
